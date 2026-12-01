@@ -42,6 +42,18 @@ variable "distro_name" {
   type = string
 }
 
+variable "hw_architecture" {
+  type = string
+}
+
+variable "os_distro" {
+  type = string
+}
+
+variable "os_version" {
+  type = string
+}
+
 variable "ssh_username" {
   type = string
 }
@@ -87,7 +99,21 @@ build {
       "desktop_enabled=true",
     ]
     ansible_env_vars = ["ANSIBLE_SSH_RETRIES=10"]
+    ansible_ssh_extra_args = [
+      "-o", "ControlMaster=auto",
+      "-o", "ControlPersist=60s",
+      "-o", "IdentitiesOnly=yes",
+      "-o", "ServerAliveInterval=60",
+      "-o", "ServerAliveCountMax=30",
+      "-o", "TCPKeepAlive=yes"
+    ]
   }
 
-  post-processor "manifest" { }
+  post-processor "manifest" {
+    custom_data = {
+      hw_architecture = var.hw_architecture
+      os_distro       = var.os_distro
+      os_version      = var.os_version
+    }
+  }
 }

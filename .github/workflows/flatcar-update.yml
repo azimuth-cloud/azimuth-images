@@ -1,7 +1,7 @@
 ---
 name: Update Flatcar stable version
 
-on:  # yamllint disable-line rule:truthy
+on: # yamllint disable-line rule:truthy
   # Allow manual executions
   workflow_dispatch:
   # Run nightly
@@ -18,7 +18,7 @@ jobs:
       current_version: ${{ steps.current.outputs.version }}
     steps:
       - name: Checkout
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
@@ -53,7 +53,7 @@ jobs:
       cosign_bundle_url: ${{ steps.publish_image.outputs.cosign-bundle-url }}
     steps:
       - name: Checkout
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
@@ -72,12 +72,18 @@ jobs:
       - name: Mount Flatcar image
         run: |
           sudo mkdir -p flatcar-mount
-          sudo guestmount -a "${IMAGE_NAME}.img" -i --ro -o allow_other flatcar-mount
+          sudo virt-filesystems --partitions --long -a "${IMAGE_NAME}.img"
+          sudo guestmount -a "${IMAGE_NAME}.img" --ro -o allow_other \
+            -m /dev/sda9:/ \
+            -m /dev/sda3:/usr \
+            flatcar-mount
         env:
           IMAGE_NAME: ${{ steps.download_image.outputs.image-name }}
 
       - name: Generate SBOM
         uses: anchore/sbom-action@e22c389904149dbc22b58101806040fa8d37a610 # v0.24.0
+        env:
+          SYFT_GOLANG_CAPTURE_SYMBOLS: all
         with:
           path: flatcar-mount
           artifact-name: "${{ steps.download_image.outputs.image-name }}-sbom.json"
@@ -90,6 +96,7 @@ jobs:
           sbom: "${{ steps.download_image.outputs.image-name }}-sbom.json"
           output-format: table
           severity-cutoff: critical
+          grype-version: v0.121.0
           only-fixed: true
           fail-build: "false"
 
@@ -119,7 +126,7 @@ jobs:
       pull-requests: write
     steps:
       - name: Checkout
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 

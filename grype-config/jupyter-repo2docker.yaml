@@ -14,15 +14,7 @@ ignore:
   # FIXME: Vulnerable symbols found but no updated Ubuntu package
   - vulnerability: GO-2024-2887
     package:
-      location: /usr/bin/snap
-  # FIXME: Vulnerable symbols found but no updated Ubuntu package
-  - vulnerability: GO-2024-2887
-    package:
       location: /usr/lib/cni/**
-  # FIXME: Vulnerable symbols found but no updated Ubuntu package
-  - vulnerability: GO-2024-2887
-    package:
-      location: /usr/lib/snapd/**
   # FIXME: Vulnerable symbols found but no updated Ubuntu package
   - vulnerability: GO-2024-2887
     package:
@@ -38,15 +30,7 @@ ignore:
   # FIXME: Vulnerable symbols found but no updated Ubuntu package
   - vulnerability: CVE-2024-24790
     package:
-      location: /usr/bin/snap
-  # FIXME: Vulnerable symbols found but no updated Ubuntu package
-  - vulnerability: CVE-2024-24790
-    package:
       location: /usr/lib/cni/**
-  # FIXME: Vulnerable symbols found but no updated Ubuntu package
-  - vulnerability: CVE-2024-24790
-    package:
-      location: /usr/lib/snapd/**
   # FIXME: Vulnerable symbols found but no updated Ubuntu package
   - vulnerability: CVE-2024-24790
     package:
@@ -72,23 +56,6 @@ ignore:
   ### CVE-2024-39462
   # Not in release [https://ubuntu.com/security/CVE-2024-39462]
   - vulnerability: CVE-2024-39462
-  ### CVE-2024-45337
-  # FIXME: Vulnerable symbols found but no updated Ubuntu package
-  - vulnerability: GHSA-v778-237x-gjrc
-    package:
-      location: /usr/bin/snap
-  # FIXME: Vulnerable symbols found but no updated Ubuntu package
-  - vulnerability: GHSA-v778-237x-gjrc
-    package:
-      location: /usr/lib/snapd/**
-  # FIXME: Vulnerable symbols found but no updated Ubuntu package
-  - vulnerability: GO-2024-3321
-    package:
-      location: /usr/bin/snap
-  # FIXME: Vulnerable symbols found but no updated Ubuntu package
-  - vulnerability: GO-2024-3321
-    package:
-      location: /usr/lib/snapd/**
   ### CVE-2024-47685
   # Not affected [https://ubuntu.com/security/CVE-2024-47685]
   - vulnerability: CVE-2024-47685
@@ -104,10 +71,6 @@ ignore:
   # FIXME: Vulnerable symbols found but no updated Ubuntu package
   - vulnerability: GO-2025-3563
     package:
-      location: /usr/bin/snap
-  # FIXME: Vulnerable symbols found but no updated Ubuntu package
-  - vulnerability: GO-2025-3563
-    package:
       location: /usr/lib/cni/**
   # FIXME: Vulnerable symbols found but no updated Ubuntu package
   - vulnerability: GO-2025-3563
@@ -128,10 +91,6 @@ ignore:
   # FIXME: Vulnerable symbols found but no updated Ubuntu package
   - vulnerability: CVE-2025-22871
     package:
-      location: /usr/bin/snap
-  # FIXME: Vulnerable symbols found but no updated Ubuntu package
-  - vulnerability: CVE-2025-22871
-    package:
       location: /usr/lib/cni/**
   # FIXME: Vulnerable symbols found but no updated Ubuntu package
   - vulnerability: CVE-2025-22871
@@ -141,6 +100,9 @@ ignore:
   - vulnerability: CVE-2025-22871
     package:
       location: /usr/libexec/podman/**
+  ### CVE-2025-39682
+  # Fixed in 6.8.0-86.87 [https://ubuntu.com/security/CVE-2025-39682]
+  - vulnerability: CVE-2025-39682
   ### CVE-2025-68121
   # FIXME: Vulnerable symbols found but no updated Ubuntu package
   - vulnerability: GO-2026-4337
@@ -181,14 +143,6 @@ ignore:
   # FIXME: Vulnerable symbols found but no updated Ubuntu package
   - vulnerability: GO-2026-4337
     package:
-      location: /usr/bin/key_label
-  # FIXME: Vulnerable symbols found but no updated Ubuntu package
-  - vulnerability: GO-2026-4337
-    package:
-      location: /usr/bin/snap
-  # FIXME: Vulnerable symbols found but no updated Ubuntu package
-  - vulnerability: GO-2026-4337
-    package:
       location: /usr/lib/cni/**
   # FIXME: Vulnerable symbols found but no updated Ubuntu package
   - vulnerability: GO-2026-4337
@@ -238,14 +192,6 @@ ignore:
   - vulnerability: CVE-2025-68121
     package:
       location: /usr/bin/runc
-  # FIXME: Vulnerable symbols found but no updated Ubuntu package
-  - vulnerability: CVE-2025-68121
-    package:
-      location: /usr/bin/key_label
-  # FIXME: Vulnerable symbols found but no updated Ubuntu package
-  - vulnerability: CVE-2025-68121
-    package:
-      location: /usr/bin/snap
   # FIXME: Vulnerable symbols found but no updated Ubuntu package
   - vulnerability: CVE-2025-68121
     package:
@@ -274,71 +220,6 @@ ignore:
   ### CVE-2026-23455
   # Not affected [https://ubuntu.com/security/CVE-2026-23455]
   - vulnerability: CVE-2026-23455
-  ### CVE-2026-27143
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/bin/buildah
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/libexec/buildah/*
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/bin/containers-storage
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/bin/fs-idmap
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/bin/memfd-bind
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/bin/pidfd-kill
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/bin/podman
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/bin/remap-rootfs
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/bin/runc
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/bin/key_label
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/bin/snap
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/lib/cni/**
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/lib/snapd/**
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/libexec/podman/**
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/local/bin/node_exporter
-  # Invalid, no vulnerable symbols included in binary
-  - vulnerability: CVE-2026-27143
-    package:
-      location: /usr/sbin/runc
   ### CVE-2026-31405
   # Not affected [https://ubuntu.com/security/CVE-2026-31405]
   - vulnerability: CVE-2026-31405
@@ -398,11 +279,6 @@ ignore:
   # SSH unlikely to be used so limited exploitability
   - vulnerability: GHSA-vgwf-h737-ff37
     package:
-      location: /usr/bin/snap
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-vgwf-h737-ff37
-    package:
       location: /usr/lib/snapd/**
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
@@ -414,11 +290,6 @@ ignore:
   # SSH unlikely to be used so limited exploitability
   - vulnerability: GHSA-89gr-r52h-f8rx
     package:
-      location: /usr/bin/snap
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-89gr-r52h-f8rx
-    package:
       location: /usr/lib/snapd/**
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
@@ -429,15 +300,16 @@ ignore:
   # SSH unlikely to be used so limited exploitability
   - vulnerability: GO-2026-5019
     package:
-      location: /usr/bin/snap
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GO-2026-5019
+      location: /usr/lib/snapd/**
+  - vulnerability: CVE-2026-39831
     package:
       location: /usr/lib/snapd/**
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
   - vulnerability: GO-2026-5019
+    package:
+      location: /usr/local/bin/node_exporter
+  - vulnerability: CVE-2026-39831
     package:
       location: /usr/local/bin/node_exporter
   ### CVE-2026-39832
@@ -445,31 +317,19 @@ ignore:
   # SSH unlikely to be used so limited exploitability
   - vulnerability: GHSA-f5wc-c3c7-36mc
     package:
-      location: /usr/bin/snap
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-f5wc-c3c7-36mc
-    package:
       location: /usr/lib/snapd/**
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
   - vulnerability: GHSA-f5wc-c3c7-36mc
     package:
       location: /usr/local/bin/node_exporter
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-f5wc-c3c7-36mc
-    package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/**
   ### CVE-2026-39833
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
   - vulnerability: GO-2026-5005
     package:
-      location: /usr/bin/snap
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GO-2026-5005
+      location: /usr/lib/snapd/**
+  - vulnerability: CVE-2026-39833
     package:
       location: /usr/lib/snapd/**
   # Vulnerable symbols found but no updated Ubuntu package
@@ -477,16 +337,9 @@ ignore:
   - vulnerability: GO-2026-5005
     package:
       location: /usr/local/bin/node_exporter
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GO-2026-5005
+  - vulnerability: CVE-2026-39833
     package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-jppx-rxg9-jmrx
-    package:
-      location: /usr/bin/snap
+      location: /usr/local/bin/node_exporter
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
   - vulnerability: GHSA-jppx-rxg9-jmrx
@@ -497,21 +350,11 @@ ignore:
   - vulnerability: GHSA-jppx-rxg9-jmrx
     package:
       location: /usr/local/bin/node_exporter
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-jppx-rxg9-jmrx
-    package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/**
   ### CVE-2026-39834
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
   - vulnerability: GHSA-rm3j-f69w-wqmq
     package:
-      location: /usr/bin/snap
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-rm3j-f69w-wqmq
-    package:
       location: /usr/lib/snapd/**
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
@@ -520,17 +363,10 @@ ignore:
       location: /usr/local/bin/node_exporter
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-rm3j-f69w-wqmq
-    package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
   - vulnerability: GO-2026-5020
     package:
-      location: /usr/bin/snap
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GO-2026-5020
+      location: /usr/lib/snapd/**
+  - vulnerability: CVE-2026-39834
     package:
       location: /usr/lib/snapd/**
   # Vulnerable symbols found but no updated Ubuntu package
@@ -538,32 +374,20 @@ ignore:
   - vulnerability: GO-2026-5020
     package:
       location: /usr/local/bin/node_exporter
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GO-2026-5020
+  - vulnerability: CVE-2026-39834
     package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/**
+      location: /usr/local/bin/node_exporter
   ### CVE-2026-42508
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
   - vulnerability: GHSA-5cgq-3rg8-m6cv
     package:
-      location: /usr/bin/snap
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-5cgq-3rg8-m6cv
-    package:
       location: /usr/lib/snapd/**
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
   - vulnerability: GHSA-5cgq-3rg8-m6cv
     package:
       location: /usr/local/bin/node_exporter
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-5cgq-3rg8-m6cv
-    package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/**
   ### CVE-2026-43011
   # Not affected [https://ubuntu.com/security/CVE-2026-43011]
   - vulnerability: CVE-2026-43011
@@ -650,48 +474,35 @@ ignore:
   # SSH unlikely to be used so limited exploitability
   - vulnerability: GHSA-x527-x647-q7gg
     package:
-      location: /usr/bin/snap
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-x527-x647-q7gg
-    package:
       location: /usr/lib/snapd/**
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
   - vulnerability: GHSA-x527-x647-q7gg
     package:
       location: /usr/local/bin/node_exporter
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-x527-x647-q7gg
-    package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/**
   ### CVE-2026-52914
-  # Fixed in 7.0.0-28.28 [https://ubuntu.com/security/CVE-2026-52914]
+  # Fixed in 6.8.0-137.137 [https://ubuntu.com/security/CVE-2026-52914]
   - vulnerability: CVE-2026-52914
   ### CVE-2026-52931
-  # Fixed in 7.0.0-28.28 [https://ubuntu.com/security/CVE-2026-52931]
+  # Fixed in 6.8.0-137.137 [https://ubuntu.com/security/CVE-2026-52931]
   - vulnerability: CVE-2026-52931
   ### CVE-2026-52958
-  # Fixed in 7.0.0-28.28 [https://ubuntu.com/security/CVE-2026-52958]
+  # Fixed in 6.8.0-136.136 [https://ubuntu.com/security/CVE-2026-52958]
   - vulnerability: CVE-2026-52958
   ### CVE-2026-52982
-  # Fixed in 7.0.0-28.28 [https://ubuntu.com/security/CVE-2026-52982]
+  # Fixed in 6.8.0-136.136 [https://ubuntu.com/security/CVE-2026-52982]
   - vulnerability: CVE-2026-52982
   ### CVE-2026-52986
-  # Fixed in 7.0.0-28.28 [https://ubuntu.com/security/CVE-2026-52986]
+  # Fixed in 6.8.0-136.136 [https://ubuntu.com/security/CVE-2026-52986]
   - vulnerability: CVE-2026-52986
-  ### CVE-2026-52989
-  # Fixed in 7.0.0-28.28 [https://ubuntu.com/security/CVE-2026-52989]
-  - vulnerability: CVE-2026-52989
-  ### CVE-2026-52989
-  # Fixed in 7.0.0-28.28 [https://ubuntu.com/security/CVE-2026-52989]
-  - vulnerability: CVE-2026-52989
-  ### CVE-2026-52989
-  # Fixed in 7.0.0-28.28 [https://ubuntu.com/security/CVE-2026-52989]
-  - vulnerability: CVE-2026-52989
+  ### CVE-2026-52955
+  # Fixed in 6.8.0-136.136 [https://ubuntu.com/security/CVE-2026-52989]
+  - vulnerability: CVE-2026-52955
+  ### CVE-2026-52993
+  # Fixed in 6.8.0-136.136 [https://ubuntu.com/security/CVE-2026-52989]
+  - vulnerability: CVE-2026-52993
   ### CVE-2026-52999
-  # Fixed in 7.0.0-28.28 [https://ubuntu.com/security/CVE-2026-52999]
+  # Fixed in 6.8.0-136.136 [https://ubuntu.com/security/CVE-2026-52999]
   - vulnerability: CVE-2026-52999
   ### CVE-2026-52989
   # Fixed in 7.0.0-28.28 [https://ubuntu.com/security/CVE-2026-52989]
@@ -700,7 +511,7 @@ ignore:
   # Fixed in 7.0.0-28.28 [https://ubuntu.com/security/CVE-2026-53010]
   - vulnerability: CVE-2026-53010
   ### CVE-2026-53043
-  # Fixed in 7.0.0-28.28 [https://ubuntu.com/security/CVE-2026-53043]
+  # Fixed in 6.8.0-136.136 [https://ubuntu.com/security/CVE-2026-53043]
   - vulnerability: CVE-2026-53043
   ### CVE-2026-53045
   # Fixed in 7.0.0-28.28 [https://ubuntu.com/security/CVE-2026-53045]
@@ -724,13 +535,13 @@ ignore:
   # FIXME: Vulnerable, work in progress 2025-08-11 [https://ubuntu.com/security/CVE-2026-53131]
   - vulnerability: CVE-2026-53131
   ### CVE-2026-53151
-  # FIXME: Vulnerable, work in progress 2025-08-11 [https://ubuntu.com/security/CVE-2026-53151]
+  # Fixed in 6.8.0-137.137 [https://ubuntu.com/security/CVE-2026-53151]
   - vulnerability: CVE-2026-53151
   ### CVE-2026-53186
   # FIXME: Vulnerable, work in progress 2025-08-11 [https://ubuntu.com/security/CVE-2026-53186]
   - vulnerability: CVE-2026-53186
   ### CVE-2026-53215
-  # FIXME: Vulnerable, work in progress 2025-08-11 [https://ubuntu.com/security/CVE-2026-53215]
+  # Fixed in 6.8.0-137.137 [https://ubuntu.com/security/CVE-2026-53215]
   - vulnerability: CVE-2026-53215
   ### CVE-2026-53216
   # FIXME: Vulnerable, work in progress 2025-08-11 [https://ubuntu.com/security/CVE-2026-53216]
@@ -739,16 +550,16 @@ ignore:
   # FIXME: Vulnerable, work in progress 2025-08-11 [https://ubuntu.com/security/CVE-2026-53221]
   - vulnerability: CVE-2026-53221
   ### CVE-2026-53224
-  # FIXME: Vulnerable, work in progress 2025-08-11 [https://ubuntu.com/security/CVE-2026-53224]
+  # Fixed in 6.8.0-138.138 [https://ubuntu.com/security/CVE-2026-53224]
   - vulnerability: CVE-2026-53224
   ### CVE-2026-53225
-  # FIXME: Vulnerable, work in progress 2025-08-11 [https://ubuntu.com/security/CVE-2026-53225]
+  # Fixed in 6.8.0-138.138 [https://ubuntu.com/security/CVE-2026-53225]
   - vulnerability: CVE-2026-53225
   ### CVE-2026-53228
-  # FIXME: Vulnerable, work in progress 2025-08-11 [https://ubuntu.com/security/CVE-2026-53228]
+  # Fixed in 6.8.0-137.137 [https://ubuntu.com/security/CVE-2026-53228]
   - vulnerability: CVE-2026-53228
   ### CVE-2026-53246
-  # FIXME: Vulnerable, work in progress 2025-08-11 [https://ubuntu.com/security/CVE-2026-53246]
+  # Fixed in 6.8.0-138.138 [https://ubuntu.com/security/CVE-2026-53246]
   - vulnerability: CVE-2026-53246
   ### CVE-2026-53247
   # FIXME: Vulnerable, work in progress 2025-08-11 [https://ubuntu.com/security/CVE-2026-53247]
@@ -757,7 +568,7 @@ ignore:
   # Fixed in 7.0.0-28.28 [https://ubuntu.com/security/CVE-2026-53309]
   - vulnerability: CVE-2026-53309
   ### CVE-2026-53355
-  # FIXME: Vulnerable, work in progress 2025-08-11 [https://ubuntu.com/security/CVE-2026-53355]
+  # Fixed in 6.8.0-138.138 [https://ubuntu.com/security/CVE-2026-53355]
   - vulnerability: CVE-2026-53355
   ### CVE-2026-53260
   # FIXME: Vulnerable, work in progress 2025-08-11 [https://ubuntu.com/security/CVE-2026-53260]
@@ -780,23 +591,186 @@ ignore:
   ### CVE-2026-63800
   # FIXME: Vulnerable, work in progress 2025-08-11 [https://ubuntu.com/security/CVE-2026-63800]
   - vulnerability: CVE-2026-63800
-  ### CVE-2026-8926
-  # Not vulnerable, no use of cURL .netrc in Grafana OCI image
-  - vulnerability: CVE-2026-8926
+  ### CVE-2026-56857
+  # Vulnerability is on Windows only.
+  - vulnerability: GO-2026-6604
+  - vulnerability: CVE-2026-56857
+  ### CVE-2026-63808
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-63808]
+  - vulnerability: CVE-2026-63808
+  ### CVE-2026-63830
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-63830]
+  - vulnerability: CVE-2026-63830
+  ### CVE-2026-63886
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-142.142 [https://ubuntu.com/security/CVE-2026-63886]
+  - vulnerability: CVE-2026-63886
+  ### CVE-2026-63887
+  # Backported fix in 6.8.0.142.142
+  - vulnerability: CVE-2026-63887
+  ### CVE-2026-63888
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-142.142 [https://ubuntu.com/security/CVE-2026-63888]
+  - vulnerability: CVE-2026-63888
+  ### CVE-2026-63912
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-142.142 [https://ubuntu.com/security/CVE-2026-63912]
+  - vulnerability: CVE-2026-63912
+  ### CVE-2026-63922
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-142.142 [https://ubuntu.com/security/CVE-2026-63922]
+  - vulnerability: CVE-2026-63922
+  ### CVE-2026-63924
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-142.142 [https://ubuntu.com/security/CVE-2026-63924]
+  - vulnerability: CVE-2026-63924
+  ### CVE-2026-63940
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-63940]
+  - vulnerability: CVE-2026-63940
+  ### CVE-2026-63992
+  # Fixed in 6.8.0-146.146 [https://ubuntu.com/security/CVE-2026-63992]
+  - vulnerability: CVE-2026-63992
+  ### CVE-2026-63993
+  # Fixed in 6.8.0-142.142 [https://ubuntu.com/security/CVE-2026-63993]
+  - vulnerability: CVE-2026-63993
+  ### CVE-2026-63994
+  # Fixed in 6.8.0-146.146 [https://ubuntu.com/security/CVE-2026-63994]
+  - vulnerability: CVE-2026-63994
+  ### CVE-2026-64000
+  # Fixed in 6.8.0-142.142 [https://ubuntu.com/security/CVE-2026-64000]
+  - vulnerability: CVE-2026-64000
+  ### CVE-2026-64007
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-142.142 [https://ubuntu.com/security/CVE-2026-64007]
+  - vulnerability: CVE-2026-64007
+  ### CVE-2026-64018
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64018]
+  - vulnerability: CVE-2026-64018
+  ### CVE-2026-64025
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64025]
+  - vulnerability: CVE-2026-64025
+  ### CVE-2026-64033
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64033]
+  - vulnerability: CVE-2026-64033
+  ### CVE-2026-64034
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64034]
+  - vulnerability: CVE-2026-64034
+  ### CVE-2026-64046
+  # Fixed in 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64046]
+  - vulnerability: CVE-2026-64046
+  ### CVE-2026-64047
+  # Fixed in 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64047]
+  - vulnerability: CVE-2026-64047
+  ### CVE-2026-64055
+  # Fixed in 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64055]
+  - vulnerability: CVE-2026-64055
+  ### CVE-2026-64056
+  # Fixed in 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64056]
+  - vulnerability: CVE-2026-64056
+  ### CVE-2026-64089
+  # Fixed in 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64089]
+  - vulnerability: CVE-2026-64089
+  ### CVE-2026-64091 
+  # FIXME: Vulnerable, no fix 2026-09-02 [https://ubuntu.com/security/CVE-2026-64091]
+  - vulnerability: CVE-2026-64091
+  ### CVE-2026-64102
+  # Fixed in 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64102]
+  - vulnerability: CVE-2026-64102
+  ### CVE-2026-64106
+  # Fixed in 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64106]
+  - vulnerability: CVE-2026-64106
+  ### CVE-2026-64113
+  # Fixed in 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64113]
+  - vulnerability: CVE-2026-64113
+  ### CVE-2026-64125
+  # Fixed in 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64125]
+  - vulnerability: CVE-2026-64125
+  ### CVE-2026-64160
+  # FIXME: Vulnerable, no fix 2026-09-02 [https://ubuntu.com/security/CVE-2026-64160]
+  - vulnerability: CVE-2026-64160
+  ### CVE-2026-64268
+  # FIXME: Vulnerable, no fix 2026-09-02 [https://ubuntu.com/security/CVE-2026-64268]
+  - vulnerability: CVE-2026-64268
+  ### CVE-2026-64269
+  # FIXME: Vulnerable, no fix 2026-09-02 [https://ubuntu.com/security/CVE-2026-64269]
+  - vulnerability: CVE-2026-64269
+  ### CVE-2026-64106
+  # FIXME: Vulnerable, no fix 2026-09-02 [https://ubuntu.com/security/CVE-2026-64106]
+  - vulnerability: CVE-2026-64106
+  ### CVE-2026-64303
+  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64303]
+  - vulnerability: CVE-2026-64303
+  ### CVE-2026-64319
+  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64319]
+  - vulnerability: CVE-2026-64319
+  ### CVE-2026-64320
+  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64320]
+  - vulnerability: CVE-2026-64320
+  ### CVE-2026-64355
+  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64355]
+  - vulnerability: CVE-2026-64355
+  ### CVE-2026-64391
+  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64391]
+  - vulnerability: CVE-2026-64391
+  ### CVE-2026-64392
+  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64392]
+  - vulnerability: CVE-2026-64392
+  ### CVE-2026-64393
+  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64393]
+  - vulnerability: CVE-2026-64393
+  ### CVE-2026-64397
+  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64397]
+  - vulnerability: CVE-2026-64397
+  ### CVE-2026-64399
+  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64399]
+  - vulnerability: CVE-2026-64399
+  ### CVE-2026-64450
+  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64450]
+  - vulnerability: CVE-2026-64450
+  ### CVE-2026-78663
+  # FIXME: Golang standard library resource consumption vuln which is pervasive in go packages.
+  - vulnerability: GO-2026-6612
+  - vulnerability: CVE-2026-78663
+  ### CVE-2026-98432
+  # Fixed in kernel 6.8.0-149.149 but Ubuntu database has not been updated.
+  - vulnerability: CVE-2026-98432
+  ### CVE-2026-100075
+  # FIXME: Vulnerable, no fix 2026-10-06 [https://ubuntu.com/security/CVE-2026-100075]
+  - vulnerability: CVE-2026-100075
+  ### CVE-2026-111497
+  # Exists only in prometheus plugin, which makes internal requests
+  - vulnerability: GO-2026-6888
     package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/**
-  ### CVE-2026-8927
-  # Not vulnerable, no use of cURL in Grafana OCI image
-  - vulnerability: CVE-2026-8927
+      location: /var/lib/podman/.local/share/containers/storage/overlay/a49855733b43027ff4c89bbaa47d318d69ecd482c5315cd6853a81b85f432f8f/diff/usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64
+  - vulnerability: CVE-2026-111497
     package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/**
-  ### CVE-2026-9079
-  # Not vulnerable, no use of cURL in Grafana OCI image
-  - vulnerability: CVE-2026-9079
+      location: /var/lib/podman/.local/share/containers/storage/overlay/a49855733b43027ff4c89bbaa47d318d69ecd482c5315cd6853a81b85f432f8f/diff/usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64
+  # Exists only in prometheus plugin, which makes internal requests
+  - vulnerability: GO-2026-6888
     package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/**
-  ### GHSA-r277-6w6q-xmqw
-  # Fixed in 13.1.2 [Grafana]
-  - vulnerability: GHSA-r277-6w6q-xmqw
+      location: /var/lib/podman/.local/share/containers/storage/overlay/a49855733b43027ff4c89bbaa47d318d69ecd482c5315cd6853a81b85f432f8f/diff/usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64
+  - vulnerability: CVE-2026-111497
     package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/**
+      location: /var/lib/podman/.local/share/containers/storage/overlay/a49855733b43027ff4c89bbaa47d318d69ecd482c5315cd6853a81b85f432f8f/diff/usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64
+  # Exists only in prometheus plugin, which makes internal requests
+  - vulnerability: GO-2026-6888
+    package:
+      location: /var/lib/podman/.local/share/containers/storage/overlay/a49855733b43027ff4c89bbaa47d318d69ecd482c5315cd6853a81b85f432f8f/diff/usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64
+  - vulnerability: CVE-2026-111497
+    package:
+      location: /var/lib/podman/.local/share/containers/storage/overlay/a49855733b43027ff4c89bbaa47d318d69ecd482c5315cd6853a81b85f432f8f/diff/usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64
+  # Stackdrive plugin for grafana not used.
+  - vulnerability: GO-2026-6888
+    package:
+      location: /var/lib/podman/.local/share/containers/storage/overlay/8fed09c0d5cfd48e01e49c081a1c13bc3019691f7a4d95cf5a3796618f32cdda/diff/usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64
+  - vulnerability: CVE-2026-111497
+    package:
+      location: /var/lib/podman/.local/share/containers/storage/overlay/8fed09c0d5cfd48e01e49c081a1c13bc3019691f7a4d95cf5a3796618f32cdda/diff/usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64
+  ### GHSA-6q48-6c7w-9gw2
+  # False positive: dev lockfile bundled with ansible collection is never installed
+  - vulnerability: GHSA-6q48-6c7w-9gw2
+    package:
+      location: /usr/lib/ansible-init/lib/python3.12/site-packages/ansible_collections/cisco/meraki/Pipfile.lock
+  # False positive: dev lockfile bundled with ansible collection is never installed
+  - vulnerability: GHSA-6q48-6c7w-9gw2
+    package:
+      location: /usr/lib/ansible-init/lib/python3.12/site-packages/ansible_collections/netbox/netbox/poetry.lock
+  ### CVE-2026-39892
+  # False positive: dev lockfile bundled with ansible collection is never installed
+  - vulnerability: CVE-2026-39892
+    package:
+      location: /usr/lib/ansible-init/lib/python3.12/site-packages/ansible_collections/grafana/grafana/Pipfile.lock

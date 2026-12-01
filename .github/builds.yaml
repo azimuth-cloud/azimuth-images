@@ -25,3 +25,7 @@
 - name: kubernetes-1-36-resolute
   template: kubernetes
   var-files: common,kvm,linux,ubuntu-resolute,kubernetes,kubernetes_1_36
+
+- name: kubernetes-1-37-resolute
+  template: kubernetes
+  var-files: common,kvm,linux,ubuntu-resolute,kubernetes,kubernetes_1_37
