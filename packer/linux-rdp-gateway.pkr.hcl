@@ -41,14 +41,17 @@ variable "distro_name" {
 
 variable "hw_architecture" {
   type = string
+  default = "x86_64"
 }
 
 variable "os_distro" {
   type = string
+  default = "ubuntu"
 }
 
 variable "os_version" {
   type = string
+  default = "26.04"
 }
 
 variable "ssh_username" {
