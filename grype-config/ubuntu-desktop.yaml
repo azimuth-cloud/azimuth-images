@@ -367,11 +367,6 @@ ignore:
   - vulnerability: GHSA-vgwf-h737-ff37
     package:
       location: /usr/libexec/apptainer/bin/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-vgwf-h737-ff37
-    package:
-      location: /usr/local/bin/node_exporter
   ### CVE-2026-39831
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
@@ -399,14 +394,6 @@ ignore:
       location: /usr/libexec/apptainer/bin/**
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
-  - vulnerability: GO-2026-5019
-    package:
-      location: /usr/local/bin/node_exporter
-  - vulnerability: CVE-2026-39831
-    package:
-      location: /usr/local/bin/node_exporter
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
   - vulnerability: GHSA-89gr-r52h-f8rx
     package:
       location: /usr/bin/apptainer
@@ -420,11 +407,6 @@ ignore:
   - vulnerability: GHSA-89gr-r52h-f8rx
     package:
       location: /usr/libexec/apptainer/bin/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-89gr-r52h-f8rx
-    package:
-      location: /usr/local/bin/node_exporter
   ### CVE-2026-39832
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
@@ -441,11 +423,6 @@ ignore:
   - vulnerability: GHSA-f5wc-c3c7-36mc
     package:
       location: /usr/libexec/apptainer/bin/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-f5wc-c3c7-36mc
-    package:
-      location: /usr/local/bin/node_exporter
   ### CVE-2026-39833
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
@@ -464,11 +441,6 @@ ignore:
       location: /usr/libexec/apptainer/bin/**
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-jppx-rxg9-jmrx
-    package:
-      location: /usr/local/bin/node_exporter
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
   - vulnerability: GO-2026-5005
     package:
       location: /usr/bin/apptainer
@@ -491,14 +463,6 @@ ignore:
   - vulnerability: CVE-2026-39833
     package:
       location: /usr/libexec/apptainer/bin/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GO-2026-5005
-    package:
-      location: /usr/local/bin/node_exporter
-  - vulnerability: CVE-2026-39833
-    package:
-      location: /usr/local/bin/node_exporter
   ### CVE-2026-39834
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
@@ -526,14 +490,6 @@ ignore:
       location: /usr/libexec/apptainer/bin/**
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
-  - vulnerability: GO-2026-5020
-    package:
-      location: /usr/local/bin/node_exporter
-  - vulnerability: CVE-2026-39834
-    package:
-      location: /usr/local/bin/node_exporter
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
   - vulnerability: GHSA-rm3j-f69w-wqmq
     package:
       location: /usr/bin/apptainer
@@ -547,11 +503,6 @@ ignore:
   - vulnerability: GHSA-rm3j-f69w-wqmq
     package:
       location: /usr/libexec/apptainer/bin/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-rm3j-f69w-wqmq
-    package:
-      location: /usr/local/bin/node_exporter
   ### CVE-2026-41293
   # FIXME: Guacamole client image vulnerable
   - vulnerability: GHSA-r29c-68gh-xp6x
@@ -587,11 +538,6 @@ ignore:
   - vulnerability: GHSA-5cgq-3rg8-m6cv
     package:
       location: /usr/libexec/apptainer/bin/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-5cgq-3rg8-m6cv
-    package:
-      location: /usr/local/bin/node_exporter
   ### CVE-2026-42778
   # FIXME: No update available for Guacamole client 2026-07-22,
   #        but limited exposure because it only listens on localhost
@@ -696,11 +642,6 @@ ignore:
   - vulnerability: GHSA-x527-x647-q7gg
     package:
       location: /usr/libexec/apptainer/bin/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-x527-x647-q7gg
-    package:
-      location: /usr/local/bin/node_exporter
   ### CVE-2026-47065
   # No use of LDAP auth in Guacamole
   - vulnerability: GHSA-v3pr-hxpr-mfm8
@@ -817,9 +758,6 @@ ignore:
   - vulnerability: CVE-2026-9079
     package:
       location: /var/lib/podman/.local/share/containers/storage/overlay/**
-  ### CVE-2026-15176
-  # Not vulnerable: NGINX only listening on localhost
-  - vulnerability: CVE-2026-15176
   ### CVE-2026-18924
   # Not vulnerable - cURL vulnerability inside nginx baseimage
   - vulnerability: CVE-2026-18924
@@ -1019,12 +957,6 @@ ignore:
   - vulnerability: CVE-2026-92388
     package:
       location: /var/lib/podman/.local/share/containers/storage/overlay/95dc95bf49b04855a36e73f86f266114ecf96aa83602b07159393bb2e3b9705f/diff/usr/bin/curl
-  ### CVE-2026-93479
-  # Not vulnerable: NGINX only listening on localhost
-  - vulnerability: CVE-2026-93479
-  ### CVE-2026-97205
-  # Not vulnerable: NGINX only listening on localhost
-  - vulnerability: CVE-2026-97205
   ### CVE-2026-98432
   # Fixed in kernel 6.8.0-149.149 but Ubuntu database has not been updated.
   - vulnerability: CVE-2026-98432

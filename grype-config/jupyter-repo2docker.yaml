@@ -321,11 +321,6 @@ ignore:
   - vulnerability: GHSA-vgwf-h737-ff37
     package:
       location: /usr/lib/snapd/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-vgwf-h737-ff37
-    package:
-      location: /usr/local/bin/node_exporter
   ### CVE-2026-39831
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
@@ -334,36 +329,18 @@ ignore:
       location: /usr/lib/snapd/**
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-89gr-r52h-f8rx
-    package:
-      location: /usr/local/bin/node_exporter
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
   - vulnerability: GO-2026-5019
     package:
       location: /usr/lib/snapd/**
   - vulnerability: CVE-2026-39831
     package:
       location: /usr/lib/snapd/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GO-2026-5019
-    package:
-      location: /usr/local/bin/node_exporter
-  - vulnerability: CVE-2026-39831
-    package:
-      location: /usr/local/bin/node_exporter
   ### CVE-2026-39832
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
   - vulnerability: GHSA-f5wc-c3c7-36mc
     package:
       location: /usr/lib/snapd/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-f5wc-c3c7-36mc
-    package:
-      location: /usr/local/bin/node_exporter
   ### CVE-2026-39833
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
@@ -375,22 +352,9 @@ ignore:
       location: /usr/lib/snapd/**
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
-  - vulnerability: GO-2026-5005
-    package:
-      location: /usr/local/bin/node_exporter
-  - vulnerability: CVE-2026-39833
-    package:
-      location: /usr/local/bin/node_exporter
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
   - vulnerability: GHSA-jppx-rxg9-jmrx
     package:
       location: /usr/lib/snapd/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-jppx-rxg9-jmrx
-    package:
-      location: /usr/local/bin/node_exporter
   ### CVE-2026-39834
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
@@ -399,36 +363,18 @@ ignore:
       location: /usr/lib/snapd/**
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-rm3j-f69w-wqmq
-    package:
-      location: /usr/local/bin/node_exporter
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
   - vulnerability: GO-2026-5020
     package:
       location: /usr/lib/snapd/**
   - vulnerability: CVE-2026-39834
     package:
       location: /usr/lib/snapd/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GO-2026-5020
-    package:
-      location: /usr/local/bin/node_exporter
-  - vulnerability: CVE-2026-39834
-    package:
-      location: /usr/local/bin/node_exporter
   ### CVE-2026-42508
   # Vulnerable symbols found but no updated Ubuntu package
   # SSH unlikely to be used so limited exploitability
   - vulnerability: GHSA-5cgq-3rg8-m6cv
     package:
       location: /usr/lib/snapd/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-5cgq-3rg8-m6cv
-    package:
-      location: /usr/local/bin/node_exporter
   ### CVE-2026-43011
   # Fixed in 6.8.0-134.134 [https://ubuntu.com/security/CVE-2026-43011]
   - vulnerability: CVE-2026-43011
@@ -510,11 +456,6 @@ ignore:
   - vulnerability: GHSA-x527-x647-q7gg
     package:
       location: /usr/lib/snapd/**
-  # Vulnerable symbols found but no updated Ubuntu package
-  # SSH unlikely to be used so limited exploitability
-  - vulnerability: GHSA-x527-x647-q7gg
-    package:
-      location: /usr/local/bin/node_exporter
   ### CVE-2026-52914
   # Fixed in 6.8.0-137.137 [https://ubuntu.com/security/CVE-2026-52914]
   - vulnerability: CVE-2026-52914
@@ -755,27 +696,6 @@ ignore:
   # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-100075]
   - vulnerability: CVE-2026-100075
   ### CVE-2026-111497
-  # Exists only in prometheus plugin, which makes internal requests
-  - vulnerability: GO-2026-6888
-    package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/a49855733b43027ff4c89bbaa47d318d69ecd482c5315cd6853a81b85f432f8f/diff/usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64
-  - vulnerability: CVE-2026-111497
-    package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/a49855733b43027ff4c89bbaa47d318d69ecd482c5315cd6853a81b85f432f8f/diff/usr/share/grafana/data/plugins-bundled/jaeger/gpx_grafana-jaeger-datasource_linux_amd64
-  # Exists only in prometheus plugin, which makes internal requests
-  - vulnerability: GO-2026-6888
-    package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/a49855733b43027ff4c89bbaa47d318d69ecd482c5315cd6853a81b85f432f8f/diff/usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64
-  - vulnerability: CVE-2026-111497
-    package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/a49855733b43027ff4c89bbaa47d318d69ecd482c5315cd6853a81b85f432f8f/diff/usr/share/grafana/data/plugins-bundled/prometheus/gpx_grafana-prometheus-datasource_linux_amd64
-  # Exists only in prometheus plugin, which makes internal requests
-  - vulnerability: GO-2026-6888
-    package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/a49855733b43027ff4c89bbaa47d318d69ecd482c5315cd6853a81b85f432f8f/diff/usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64
-  - vulnerability: CVE-2026-111497
-    package:
-      location: /var/lib/podman/.local/share/containers/storage/overlay/a49855733b43027ff4c89bbaa47d318d69ecd482c5315cd6853a81b85f432f8f/diff/usr/share/grafana/data/plugins-bundled/stackdriver/gpx_grafana_cloudmonitoring_datasource_linux_amd64
   # Stackdrive plugin for grafana not used.
   - vulnerability: GO-2026-6888
     package:
