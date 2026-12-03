@@ -1045,9 +1045,69 @@ ignore:
   - vulnerability: CVE-2026-39892
     package:
       location: /usr/lib/ansible-init/lib/python3.12/site-packages/ansible_collections/grafana/grafana/Pipfile.lock
+  ### CVE-2026-72200
+  # No use of NTFS in azimuth
+  - vulnerability: CVE-2026-72200
+  ### CVE-2026-72472
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-72472]
+  - vulnerability: CVE-2026-72472
   ### CVE-2026-76183
   # Guacamole only listening on localhost
   - vulnerability: CVE-2026-76183
+  ### CVE-2026-80670
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-80670]
+  - vulnerability: CVE-2026-80670
+  ### CVE-2026-80725
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-80725]
+  - vulnerability: CVE-2026-80725
+  ### CVE-2026-89637
+  # No use of samba in Azimuth
+  - vulnerability: CVE-2026-89637
+  ### CVE-2026-89675
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-89675]
+  - vulnerability: CVE-2026-89675
+  ### CVE-2026-99304
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99304]
+  - vulnerability: CVE-2026-99304
+  ### CVE-2026-99306
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99306]
+  - vulnerability: CVE-2026-99306
+  ### CVE-2026-99310
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99310]
+  - vulnerability: CVE-2026-99310
+  ### CVE-2026-99362
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99362]
+  - vulnerability: CVE-2026-99362
+  ### CVE-2026-99366
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99366]
+  - vulnerability: CVE-2026-99366
+  ### CVE-2026-99370
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99370]
+  - vulnerability: CVE-2026-99370
+  ### CVE-2026-99385
+  # No use of samba in Azimuth
+  - vulnerability: CVE-2026-99385
+  ### CVE-2026-99513
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99513]
+  - vulnerability: CVE-2026-99513
+  ### CVE-2026-99544
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99544]
+  - vulnerability: CVE-2026-99544
+  ### CVE-2026-99590
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99590]
+  - vulnerability: CVE-2026-99590
+  ### CVE-2026-99634
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99634]
+  - vulnerability: CVE-2026-99634
+  ### CVE-2026-99676
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99676]
+  - vulnerability: CVE-2026-99676
+  ### CVE-2026-99679
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99679]
+  - vulnerability: CVE-2026-99679
+  ### CVE-2026-99680
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99680]
+  - vulnerability: CVE-2026-99680
   ### CVE-2026-111497
   # Stackdrive plugin for grafana not used.
   - vulnerability: GO-2026-6888
