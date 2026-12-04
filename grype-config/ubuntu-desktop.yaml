@@ -1007,16 +1007,28 @@ ignore:
   - vulnerability: CVE-2026-86414
     package:
       location: /var/lib/podman/.local/share/containers/storage/overlay/95dc95bf49b04855a36e73f86f266114ecf96aa83602b07159393bb2e3b9705f/diff/usr/bin/curl
+  # No use of curl in nginx image
+  - vulnerability: CVE-2026-86414
+    package:
+      location: /var/lib/podman/.local/share/containers/storage/overlay/c0ce485a15c6b9844c7c77142d5ffd6fbefd94975ae0857a7c8872c8ac855b1d/diff/usr/bin/curl
   ### CVE-2026-87866
   # Only relevant when curl is built with wolfssh
   - vulnerability: CVE-2026-87866
     package:
       location: /var/lib/podman/.local/share/containers/storage/overlay/95dc95bf49b04855a36e73f86f266114ecf96aa83602b07159393bb2e3b9705f/diff/usr/bin/curl
+  # No use of curl in nginx image
+  - vulnerability: CVE-2026-87866
+    package:
+      location: /var/lib/podman/.local/share/containers/storage/overlay/c0ce485a15c6b9844c7c77142d5ffd6fbefd94975ae0857a7c8872c8ac855b1d/diff/usr/bin/curl
   ### CVE-2026-92388
   # Curl in nginx image is not used.
   - vulnerability: CVE-2026-92388
     package:
       location: /var/lib/podman/.local/share/containers/storage/overlay/95dc95bf49b04855a36e73f86f266114ecf96aa83602b07159393bb2e3b9705f/diff/usr/bin/curl
+  # DoS, no use of curl in nginx image
+  - vulnerability: CVE-2026-92388
+    package:
+      location: /var/lib/podman/.local/share/containers/storage/overlay/c0ce485a15c6b9844c7c77142d5ffd6fbefd94975ae0857a7c8872c8ac855b1d/diff/usr/bin/curl
   ### CVE-2026-98432
   # Fixed in kernel 6.8.0-149.149 but Ubuntu database has not been updated.
   - vulnerability: CVE-2026-98432
