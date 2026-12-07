@@ -3,10 +3,16 @@
 This repository contains [Packer](https://www.packer.io/) template definitions
 for building images for use with [Azimuth](https://github.com/azimuth-cloud/azimuth).
 
-The templates work by provisioning machines in an [OpenStack](https://www.openstack.org/)
-project and configuring them using [Ansible](https://www.ansible.com/) before
-converting to an image. These images are then downloaded from OpenStack and uploaded
-to S3 for distribution in an Azimuth release.
+Packer starts a machine in OpenStack and provisions it with Ansible.
+CI uploads the finished image to object storage.
+If you want to use an image from an existing release, download `manifest.json` from the [release assets](https://github.com/azimuth-cloud/azimuth-images/releases).
+Look up the image name to find its download URL, checksums, signature bundle and software bill of materials (SBOM).
+For Flatcar with system extensions, use `flatcar-sysext-manifest.json` to find the base image and extensions for your Kubernetes version and CPU architecture.
+The [community images guide](https://azimuth-config.readthedocs.io/en/stable/configuration/09-community-images/) explains how Azimuth imports images into Glance.
+
+The [repository licence](./LICENSE) covers Azimuth's own build scripts and templates.
+When redistributing a built image, check the licences of its base operating system and installed packages.
+The linked SBOM lists the software found in the image.
 
 ## Building an image manually
 
@@ -17,21 +23,17 @@ an RC file or `clouds.yaml`, e.g.:
 export OS_CLOUD=openstack
 ```
 
-This repository has a concept of "environments", allowing builds to be customised for
-different clouds if required, for example in a fork. These manifest as directories
-under `env`, where environment are set that in turn can specify Packer var files
-under `var`.
+The build script loads the shared settings in [env/base](./env/base/), then applies overrides from `env/$ENVIRONMENT`.
+For examples of cloud-specific networks and Packer variable files, see [env/arcus](./env/arcus/) and [env/leafcloud](./env/leafcloud/).
 
-Currently, the repository contains a `base` environment with cloud-agnostic configuration
-and an `arcus` environment that contains configuration for the continuous integration
-environment, which is kindly hosted on the Arcus cloud at the University of Cambridge.
-
-To build images manually, outside of CI, first ensure you have Packer installed and
-the required providers installed:
+Install Packer and initialise its plugins from the root of the repository:
 
 ```sh
 packer init ./config.pkr.hcl
 ```
+
+The build also needs `jq` and, for conversion to QCOW2, `qemu-img`.
+For Kubernetes images, initialise the image-builder submodule with `git submodule update --init --recursive`.
 
 Next, install [uv](https://docs.astral.sh/uv/) and use it to create a virtual
 environment and install the Python and Ansible dependencies:
@@ -60,11 +62,11 @@ For example, to build a workstation image, the following command can be used:
 ```sh
 ENVIRONMENT=myenv \
 PACKER_TEMPLATE=linux-desktop \
-ENV_VAR_FILES=common,kvm,linux,ubuntu-jammy \
+ENV_VAR_FILES=common,kvm,linux,ubuntu-noble \
 ./bin/build-image
 ```
 
-This will result in a private image being created in the target OpenStack project.
+The workstation build downloads the image, removes the build copy from OpenStack and leaves a `.qcow2` file in the current directory.
 
 ## Developing locally
 
@@ -75,7 +77,7 @@ docker run --rm \
     -e RUN_LOCAL=true \
     --env-file "super-linter.env" \
     -v "$(pwd)":/tmp/lint \
-    ghcr.io/super-linter/super-linter:v7.3.0
+    ghcr.io/super-linter/super-linter:slim-v8.6.0
 ```
 
 ```sh
