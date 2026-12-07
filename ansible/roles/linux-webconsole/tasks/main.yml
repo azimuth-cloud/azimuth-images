@@ -20,9 +20,37 @@
     - "{{ role_path }}/vars/{{ ansible_facts['distribution'] }}-{{ ansible_facts['distribution_version'] }}.yml"
 
 - name: Add apptainer repository
-  ansible.builtin.apt_repository:
-    repo: "ppa:apptainer/ppa"
-    update_cache: true
+  block:
+    - name: Download apptainer PPA signing key
+      ansible.builtin.get_url:
+        url: https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xF6B0F5193D4F3301EF491FF0AFE36534FC6218AE
+        dest: /etc/apt/keyrings/apptainer.asc
+        mode: "0644"
+        timeout: 30
+      register: linux_webconsole_apptainer_key_download
+      until: linux_webconsole_apptainer_key_download is succeeded
+      retries: 5
+      delay: 10
+
+    - name: Read apptainer PPA signing key fingerprint
+      ansible.builtin.command: >-
+        gpg --show-keys --with-colons /etc/apt/keyrings/apptainer.asc
+      register: linux_webconsole_apptainer_key
+      changed_when: false
+
+    - name: Verify apptainer PPA signing key fingerprint
+      ansible.builtin.assert:
+        that:
+          - "'fpr:::::::::F6B0F5193D4F3301EF491FF0AFE36534FC6218AE:' in linux_webconsole_apptainer_key.stdout"
+        fail_msg: Apptainer PPA signing key does not have the expected fingerprint
+
+    - name: Add apptainer APT repository
+      ansible.builtin.apt_repository:
+        # yamllint disable-line rule:line-length
+        repo: "deb [signed-by=/etc/apt/keyrings/apptainer.asc] https://ppa.launchpadcontent.net/apptainer/ppa/ubuntu {{ ansible_facts['distribution_release'] }} main"
+        filename: apptainer
+        state: present
+        update_cache: true
 
 - name: Install apptainer
   ansible.builtin.apt:

@@ -37,6 +37,33 @@ ignore:
   ### CVE-2025-39682
   # Fixed in 6.8.0-86.87 [https://ubuntu.com/security/CVE-2025-39682]
   - vulnerability: CVE-2025-39682
+  ### CVE-2025-40074
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2025-40074]
+  - vulnerability: CVE-2025-40074
+  ### CVE-2025-40099
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-106.106 [https://ubuntu.com/security/CVE-2025-40099]
+  - vulnerability: CVE-2025-40099
+  ### CVE-2025-40176
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-106.106 [https://ubuntu.com/security/CVE-2025-40176]
+  - vulnerability: CVE-2025-40176
+  ### CVE-2025-40252
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-106.106 [https://ubuntu.com/security/CVE-2025-40252]
+  - vulnerability: CVE-2025-40252
+  ### CVE-2025-40257
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-106.106 [https://ubuntu.com/security/CVE-2025-40257]
+  - vulnerability: CVE-2025-40257
+  ### CVE-2025-40258
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-106.106 [https://ubuntu.com/security/CVE-2025-40258]
+  - vulnerability: CVE-2025-40258
+  ### CVE-2025-40261
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-106.106 [https://ubuntu.com/security/CVE-2025-40261]
+  - vulnerability: CVE-2025-40261
+  ### CVE-2025-40343
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-106.106 [https://ubuntu.com/security/CVE-2025-40343]
+  - vulnerability: CVE-2025-40343
+  ### CVE-2025-40350
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-106.106 [https://ubuntu.com/security/CVE-2025-40350]
+  - vulnerability: CVE-2025-40350
   ### CVE-2025-68121
   # FIXME: Vulnerable symbols found but no updated Ubuntu package
   - vulnerability: CVE-2025-68121
@@ -70,6 +97,39 @@ ignore:
   - vulnerability: GO-2026-4337
     package:
       location: /var/lib/containerd/io.containerd.snapshotter.v1.overlayfs/**
+  ### CVE-2025-68192
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-106.106 [https://ubuntu.com/security/CVE-2025-68192]
+  - vulnerability: CVE-2025-68192
+  ### CVE-2025-68263
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-110.110 [https://ubuntu.com/security/CVE-2025-68263]
+  - vulnerability: CVE-2025-68263
+  ### CVE-2025-68284
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-106.106 [https://ubuntu.com/security/CVE-2025-68284]
+  - vulnerability: CVE-2025-68284
+  ### CVE-2025-68285
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-106.106 [https://ubuntu.com/security/CVE-2025-68285]
+  - vulnerability: CVE-2025-68285
+  ### CVE-2025-68301
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-106.106 [https://ubuntu.com/security/CVE-2025-68301]
+  - vulnerability: CVE-2025-68301
+  ### CVE-2025-68315
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-106.106 [https://ubuntu.com/security/CVE-2025-68315]
+  - vulnerability: CVE-2025-68315
+  ### CVE-2025-68741
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-110.110 [https://ubuntu.com/security/CVE-2025-68741]
+  - vulnerability: CVE-2025-68741
+  ### CVE-2025-68745
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2025-68745]
+  - vulnerability: CVE-2025-68745
+  ### CVE-2025-68775
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-110.110 [https://ubuntu.com/security/CVE-2025-68775]
+  - vulnerability: CVE-2025-68775
+  ### CVE-2025-68794
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-110.110 [https://ubuntu.com/security/CVE-2025-68794]
+  - vulnerability: CVE-2025-68794
+  ### CVE-2025-68809
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-110.110 [https://ubuntu.com/security/CVE-2025-68809]
+  - vulnerability: CVE-2025-68809
   ### CVE-2026-23112
   # Fixed in 6.8.0-111.111 [https://ubuntu.com/security/CVE-2026-23112]
   - vulnerability: CVE-2026-23112
@@ -83,10 +143,10 @@ ignore:
   # Fixed in 6.8.0-134.134 [https://ubuntu.com/security/CVE-2026-23455]
   - vulnerability: CVE-2026-23455
     ### CVE-2026-31405
-  # FIXME: Vulnerable, no fix 2026-07-20 [https://ubuntu.com/security/CVE-2026-31405]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-136.136 [https://ubuntu.com/security/CVE-2026-31405]
   - vulnerability: CVE-2026-31405
   ### CVE-2026-31414
-  # FIXME: Vulnerable, no fix 2026-07-20 [https://ubuntu.com/security/CVE-2026-31414]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-136.136 [https://ubuntu.com/security/CVE-2026-31414]
   - vulnerability: CVE-2026-31414
   ### CVE-2026-31448
   # Fixed in 6.8.0-134.134 [https://ubuntu.com/security/CVE-2026-31448]
@@ -131,7 +191,7 @@ ignore:
   # Fixed in 6.8.0-134.134 [https://ubuntu.com/security/CVE-2026-31685]
   - vulnerability: CVE-2026-31685
   ### CVE-2026-31705
-  # FIXME: Vulnerable, no fix 2026-07-20 [https://ubuntu.com/security/CVE-2026-31705]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-136.136 [https://ubuntu.com/security/CVE-2026-31705]
   - vulnerability: CVE-2026-31705
   ### CVE-2026-33186
   # Not vulnerable, doesn't contain affected symbols
@@ -262,7 +322,7 @@ ignore:
   # Fixed in 6.8.0-134.134 [https://ubuntu.com/security/CVE-2026-43071]
   - vulnerability: CVE-2026-43071
   ### CVE-2026-43083
-  # FIXME: Vulnerable, no fix 2026-07-20 [https://ubuntu.com/security/CVE-2026-43083]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-137.137 [https://ubuntu.com/security/CVE-2026-43083]
   - vulnerability: CVE-2026-43083
   ### CVE-2026-43117
   # Fixed in 6.8.0-134.134 [https://ubuntu.com/security/CVE-2026-43117]
@@ -274,7 +334,7 @@ ignore:
   # Fixed in 6.8.0-134.134 [https://ubuntu.com/security/CVE-2026-43186]
   - vulnerability: CVE-2026-43186
   ### CVE-2026-43197
-  # FIXME: Vulnerable, no fix 2026-07-20 [https://ubuntu.com/security/CVE-2026-43197]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-137.137 [https://ubuntu.com/security/CVE-2026-43197]
   - vulnerability: CVE-2026-43197
   ### CVE-2026-43304
   # Fixed in 6.8.0-134.134 [https://ubuntu.com/security/CVE-2026-43304]
@@ -316,7 +376,7 @@ ignore:
   # Fixed in 6.8.0-134.134 [https://ubuntu.com/security/CVE-2026-46135]
   - vulnerability: CVE-2026-46135
   ### CVE-2026-46137
-  # FIXME: Vulnerable, no fix 2026-07-20 [https://ubuntu.com/security/CVE-2026-46137]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-136.136 [https://ubuntu.com/security/CVE-2026-46137]
   - vulnerability: CVE-2026-46137
   ### CVE-2026-46185
   # Fixed in 6.8.0-134.134 [https://ubuntu.com/security/CVE-2026-46185]
@@ -328,7 +388,7 @@ ignore:
   # Fixed in 6.8.0-134.134 [https://ubuntu.com/security/CVE-2026-46289]
   - vulnerability: CVE-2026-46289
   ### CVE-2026-46325
-  # FIXME: Vulnerable, no fix 2026-07-20 [https://ubuntu.com/security/CVE-2026-46325]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-137.137 [https://ubuntu.com/security/CVE-2026-46325]
   - vulnerability: CVE-2026-46325
     ### CVE-2026-46595
   # Vulnerable symbols found but no updated Ubuntu package
@@ -386,22 +446,22 @@ ignore:
   # Fixed in 6.8.0-136.136 [https://ubuntu.com/security/CVE-2026-53088]
   - vulnerability: CVE-2026-53088
   ### CVE-2026-53131
-  # FIXME: Vulnerable, no fix 2026-07-20 [https://ubuntu.com/security/CVE-2026-53131]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-142.142 [https://ubuntu.com/security/CVE-2026-53131]
   - vulnerability: CVE-2026-53131
   ### CVE-2026-53151
   # Fixed in 6.8.0-137.137 [https://ubuntu.com/security/CVE-2026-53151]
   - vulnerability: CVE-2026-53151
   ### CVE-2026-53186
-  # FIXME: Vulnerable, no fix 2026-07-20 [https://ubuntu.com/security/CVE-2026-53186]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-142.142 [https://ubuntu.com/security/CVE-2026-53186]
   - vulnerability: CVE-2026-53186
   ### CVE-2026-53215
   # Fixed in 6.8.0-137.137 [https://ubuntu.com/security/CVE-2026-53215]
   - vulnerability: CVE-2026-53215
   ### CVE-2026-53216
-  # FIXME: Vulnerable, no fix 2026-07-20 [https://ubuntu.com/security/CVE-2026-53216]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-142.142 [https://ubuntu.com/security/CVE-2026-53216]
   - vulnerability: CVE-2026-53216
   ### CVE-2026-53221
-  # FIXME: Vulnerable, no fix 2026-07-20 [https://ubuntu.com/security/CVE-2026-53221]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-142.142 [https://ubuntu.com/security/CVE-2026-53221]
   - vulnerability: CVE-2026-53221
   ### CVE-2026-53224
   # Fixed in 6.8.0-138.138 [https://ubuntu.com/security/CVE-2026-53224]
@@ -416,7 +476,7 @@ ignore:
   # Fixed in 6.8.0-138.138 [https://ubuntu.com/security/CVE-2026-53246]
   - vulnerability: CVE-2026-53246
   ### CVE-2026-53247
-  # FIXME: Vulnerable, no fix 2026-07-20 [https://ubuntu.com/security/CVE-2026-53247]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-138.138 [https://ubuntu.com/security/CVE-2026-53247]
   - vulnerability: CVE-2026-53247
   ### CVE-2026-53309
   # Fixed in 6.8.0-136.136 [https://ubuntu.com/security/CVE-2026-53309]
@@ -425,23 +485,23 @@ ignore:
   # Fixed in 6.8.0-138.138 [https://ubuntu.com/security/CVE-2026-53355]
   - vulnerability: CVE-2026-53355
   ### CVE-2026-53384
-  # FIXME: Vulnerable, no fix 2026-08-05 [https://ubuntu.com/security/CVE-2026-53384]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-53384]
   - vulnerability: CVE-2026-53384
   ### CVE-2026-53398
-  # FIXME: Vulnerable, no fix 2026-08-05 [https://ubuntu.com/security/CVE-2026-53398]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-53398]
   - vulnerability: CVE-2026-53398
   ### CVE-2026-53399
-  # FIXME: Vulnerable, no fix 2026-08-05 [https://ubuntu.com/security/CVE-2026-53399]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-53399]
   - vulnerability: CVE-2026-53399
   ### CVE-2026-56857
   # Vulnerability is on Windows only.
   - vulnerability: GO-2026-6604
   - vulnerability: CVE-2026-56857
   ### CVE-2026-63795
-  # FIXME: Vulnerable, no fix 2026-08-05 [https://ubuntu.com/security/CVE-2026-63795]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-63795]
   - vulnerability: CVE-2026-63795
   ### CVE-2026-63800
-  # FIXME: Vulnerable, no fix 2026-08-05 [https://ubuntu.com/security/CVE-2026-63800]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-63800]
   - vulnerability: CVE-2026-63800
   ### CVE-2026-63808
   # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-63808]
@@ -513,7 +573,7 @@ ignore:
   # Fixed in 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64089]
   - vulnerability: CVE-2026-64089
   ### CVE-2026-64091
-  # FIXME: Vulnerable, no fix 2026-09-02 [https://ubuntu.com/security/CVE-2026-64091]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-142.142 [https://ubuntu.com/security/CVE-2026-64091]
   - vulnerability: CVE-2026-64091
   ### CVE-2026-64102
   # Fixed in 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64102]
@@ -531,43 +591,43 @@ ignore:
   # FIXME: Vulnerable, no fix 2026-09-02 [https://ubuntu.com/security/CVE-2026-64160]
   - vulnerability: CVE-2026-64160
   ### CVE-2026-64268
-  # FIXME: Vulnerable, no fix 2026-09-02 [https://ubuntu.com/security/CVE-2026-64268]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64268]
   - vulnerability: CVE-2026-64268
   ### CVE-2026-64269
-  # FIXME: Vulnerable, no fix 2026-09-02 [https://ubuntu.com/security/CVE-2026-64269]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64269]
   - vulnerability: CVE-2026-64269
   ### CVE-2026-64106
-  # FIXME: Vulnerable, no fix 2026-09-02 [https://ubuntu.com/security/CVE-2026-64106]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-139.139 [https://ubuntu.com/security/CVE-2026-64106]
   - vulnerability: CVE-2026-64106
   ### CVE-2026-64303
-  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64303]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64303]
   - vulnerability: CVE-2026-64303
   ### CVE-2026-64319
-  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64319]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64319]
   - vulnerability: CVE-2026-64319
   ### CVE-2026-64320
-  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64320]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64320]
   - vulnerability: CVE-2026-64320
   ### CVE-2026-64355
-  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64355]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64355]
   - vulnerability: CVE-2026-64355
   ### CVE-2026-64391
-  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64391]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64391]
   - vulnerability: CVE-2026-64391
   ### CVE-2026-64392
-  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64392]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64392]
   - vulnerability: CVE-2026-64392
   ### CVE-2026-64393
-  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64393]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64393]
   - vulnerability: CVE-2026-64393
   ### CVE-2026-64397
-  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64397]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64397]
   - vulnerability: CVE-2026-64397
   ### CVE-2026-64399
-  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64399]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64399]
   - vulnerability: CVE-2026-64399
   ### CVE-2026-64450
-  # FIXME: Vulnerable, no fix 2026-09-19 [https://ubuntu.com/security/CVE-2026-64450]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64450]
   - vulnerability: CVE-2026-64450
   ### CVE-2026-78663
   # FIXME: Golang standard library resource consumption vuln which is pervasive in go packages.
@@ -577,7 +637,7 @@ ignore:
   # Fixed in kernel 6.8.0-149.149 but Ubuntu database has not been updated.
   - vulnerability: CVE-2026-98432
   ### CVE-2026-100075
-  # FIXME: Vulnerable, no fix 2026-10-06 [https://ubuntu.com/security/CVE-2026-100075]
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-100075]
   - vulnerability: CVE-2026-100075
   ### GHSA-6q48-6c7w-9gw2
   # False positive: dev lockfile bundled with ansible collection is never installed
@@ -593,3 +653,816 @@ ignore:
   - vulnerability: CVE-2026-39892
     package:
       location: /usr/lib/ansible-init/lib/python3.12/site-packages/ansible_collections/grafana/grafana/Pipfile.lock
+  ### CVE-2026-63825
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-63825]
+  - vulnerability: CVE-2026-63825
+  ### CVE-2026-63978
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-63978]
+  - vulnerability: CVE-2026-63978
+  ### CVE-2026-63979
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-63979]
+  - vulnerability: CVE-2026-63979
+  ### CVE-2026-63984
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-142.142 [https://ubuntu.com/security/CVE-2026-63984]
+  - vulnerability: CVE-2026-63984
+  ### CVE-2026-64523
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-64523]
+  - vulnerability: CVE-2026-64523
+  ### CVE-2026-64530
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64530]
+  - vulnerability: CVE-2026-64530
+  ### CVE-2026-64534
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64534]
+  - vulnerability: CVE-2026-64534
+  ### CVE-2026-64535
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64535]
+  - vulnerability: CVE-2026-64535
+  ### CVE-2026-64541
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64541]
+  - vulnerability: CVE-2026-64541
+  ### CVE-2026-64551
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64551]
+  - vulnerability: CVE-2026-64551
+  ### CVE-2026-64564
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-64564]
+  - vulnerability: CVE-2026-64564
+  ### CVE-2026-68082
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-68082]
+  - vulnerability: CVE-2026-68082
+  ### CVE-2026-68083
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68083]
+  - vulnerability: CVE-2026-68083
+  ### CVE-2026-68117
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68117]
+  - vulnerability: CVE-2026-68117
+  ### CVE-2026-68123
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68123]
+  - vulnerability: CVE-2026-68123
+  ### CVE-2026-68124
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68124]
+  - vulnerability: CVE-2026-68124
+  ### CVE-2026-68127
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68127]
+  - vulnerability: CVE-2026-68127
+  ### CVE-2026-68136
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68136]
+  - vulnerability: CVE-2026-68136
+  ### CVE-2026-68137
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68137]
+  - vulnerability: CVE-2026-68137
+  ### CVE-2026-68144
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68144]
+  - vulnerability: CVE-2026-68144
+  ### CVE-2026-68154
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68154]
+  - vulnerability: CVE-2026-68154
+  ### CVE-2026-68156
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68156]
+  - vulnerability: CVE-2026-68156
+  ### CVE-2026-68158
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68158]
+  - vulnerability: CVE-2026-68158
+  ### CVE-2026-68159
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-68159]
+  - vulnerability: CVE-2026-68159
+  ### CVE-2026-68160
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68160]
+  - vulnerability: CVE-2026-68160
+  ### CVE-2026-68161
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68161]
+  - vulnerability: CVE-2026-68161
+  ### CVE-2026-68300
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68300]
+  - vulnerability: CVE-2026-68300
+  ### CVE-2026-68302
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68302]
+  - vulnerability: CVE-2026-68302
+  ### CVE-2026-68343
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68343]
+  - vulnerability: CVE-2026-68343
+  ### CVE-2026-68388
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68388]
+  - vulnerability: CVE-2026-68388
+  ### CVE-2026-68426
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-68426]
+  - vulnerability: CVE-2026-68426
+  ### CVE-2026-68431
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-68431]
+  - vulnerability: CVE-2026-68431
+  ### CVE-2026-68457
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68457]
+  - vulnerability: CVE-2026-68457
+  ### CVE-2026-68476
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68476]
+  - vulnerability: CVE-2026-68476
+  ### CVE-2026-68477
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-68477]
+  - vulnerability: CVE-2026-68477
+  ### CVE-2026-72014
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72014]
+  - vulnerability: CVE-2026-72014
+  ### CVE-2026-72020
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72020]
+  - vulnerability: CVE-2026-72020
+  ### CVE-2026-72033
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72033]
+  - vulnerability: CVE-2026-72033
+  ### CVE-2026-72041
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72041]
+  - vulnerability: CVE-2026-72041
+  ### CVE-2026-72065
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72065]
+  - vulnerability: CVE-2026-72065
+  ### CVE-2026-72069
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72069]
+  - vulnerability: CVE-2026-72069
+  ### CVE-2026-72083
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72083]
+  - vulnerability: CVE-2026-72083
+  ### CVE-2026-72084
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72084]
+  - vulnerability: CVE-2026-72084
+  ### CVE-2026-72085
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72085]
+  - vulnerability: CVE-2026-72085
+  ### CVE-2026-72098
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-72098]
+  - vulnerability: CVE-2026-72098
+  ### CVE-2026-72129
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72129]
+  - vulnerability: CVE-2026-72129
+  ### CVE-2026-72130
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72130]
+  - vulnerability: CVE-2026-72130
+  ### CVE-2026-72191
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72191]
+  - vulnerability: CVE-2026-72191
+  ### CVE-2026-72192
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72192]
+  - vulnerability: CVE-2026-72192
+  ### CVE-2026-72194
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72194]
+  - vulnerability: CVE-2026-72194
+  ### CVE-2026-72200
+  # No use of NTFS in azimuth
+  - vulnerability: CVE-2026-72200
+  ### CVE-2026-72217
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72217]
+  - vulnerability: CVE-2026-72217
+  ### CVE-2026-72221
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72221]
+  - vulnerability: CVE-2026-72221
+  ### CVE-2026-72222
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72222]
+  - vulnerability: CVE-2026-72222
+  ### CVE-2026-72226
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72226]
+  - vulnerability: CVE-2026-72226
+  ### CVE-2026-72234
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72234]
+  - vulnerability: CVE-2026-72234
+  ### CVE-2026-72251
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72251]
+  - vulnerability: CVE-2026-72251
+  ### CVE-2026-72288
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-72288]
+  - vulnerability: CVE-2026-72288
+  ### CVE-2026-72289
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72289]
+  - vulnerability: CVE-2026-72289
+  ### CVE-2026-72296
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72296]
+  - vulnerability: CVE-2026-72296
+  ### CVE-2026-72299
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72299]
+  - vulnerability: CVE-2026-72299
+  ### CVE-2026-72317
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72317]
+  - vulnerability: CVE-2026-72317
+  ### CVE-2026-72318
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72318]
+  - vulnerability: CVE-2026-72318
+  ### CVE-2026-72319
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72319]
+  - vulnerability: CVE-2026-72319
+  ### CVE-2026-72320
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72320]
+  - vulnerability: CVE-2026-72320
+  ### CVE-2026-72322
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72322]
+  - vulnerability: CVE-2026-72322
+  ### CVE-2026-72323
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72323]
+  - vulnerability: CVE-2026-72323
+  ### CVE-2026-72329
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-72329]
+  - vulnerability: CVE-2026-72329
+  ### CVE-2026-72339
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72339]
+  - vulnerability: CVE-2026-72339
+  ### CVE-2026-72348
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72348]
+  - vulnerability: CVE-2026-72348
+  ### CVE-2026-72351
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72351]
+  - vulnerability: CVE-2026-72351
+  ### CVE-2026-72398
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-72398]
+  - vulnerability: CVE-2026-72398
+  ### CVE-2026-72399
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72399]
+  - vulnerability: CVE-2026-72399
+  ### CVE-2026-72421
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72421]
+  - vulnerability: CVE-2026-72421
+  ### CVE-2026-72422
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72422]
+  - vulnerability: CVE-2026-72422
+  ### CVE-2026-72436
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72436]
+  - vulnerability: CVE-2026-72436
+  ### CVE-2026-72466
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72466]
+  - vulnerability: CVE-2026-72466
+  ### CVE-2026-72472
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-72472]
+  - vulnerability: CVE-2026-72472
+  ### CVE-2026-72473
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72473]
+  - vulnerability: CVE-2026-72473
+  ### CVE-2026-72491
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72491]
+  - vulnerability: CVE-2026-72491
+  ### CVE-2026-72494
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-72494]
+  - vulnerability: CVE-2026-72494
+  ### CVE-2026-72495
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-72495]
+  - vulnerability: CVE-2026-72495
+  ### CVE-2026-72496
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-72496]
+  - vulnerability: CVE-2026-72496
+  ### CVE-2026-74255
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-74255]
+  - vulnerability: CVE-2026-74255
+  ### CVE-2026-74268
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74268]
+  - vulnerability: CVE-2026-74268
+  ### CVE-2026-74269
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-74269]
+  - vulnerability: CVE-2026-74269
+  ### CVE-2026-74279
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-74279]
+  - vulnerability: CVE-2026-74279
+  ### CVE-2026-74280
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-74280]
+  - vulnerability: CVE-2026-74280
+  ### CVE-2026-74287
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-74287]
+  - vulnerability: CVE-2026-74287
+  ### CVE-2026-74310
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-74310]
+  - vulnerability: CVE-2026-74310
+  ### CVE-2026-74345
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-74345]
+  - vulnerability: CVE-2026-74345
+  ### CVE-2026-74350
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74350]
+  - vulnerability: CVE-2026-74350
+  ### CVE-2026-74376
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-74376]
+  - vulnerability: CVE-2026-74376
+  ### CVE-2026-74384
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-74384]
+  - vulnerability: CVE-2026-74384
+  ### CVE-2026-74394
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-74394]
+  - vulnerability: CVE-2026-74394
+  ### CVE-2026-74398
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-74398]
+  - vulnerability: CVE-2026-74398
+  ### CVE-2026-74401
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-74401]
+  - vulnerability: CVE-2026-74401
+  ### CVE-2026-74406
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-74406]
+  - vulnerability: CVE-2026-74406
+  ### CVE-2026-74427
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-74427]
+  - vulnerability: CVE-2026-74427
+  ### CVE-2026-74436
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-74436]
+  - vulnerability: CVE-2026-74436
+  ### CVE-2026-74473
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74473]
+  - vulnerability: CVE-2026-74473
+  ### CVE-2026-74474
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74474]
+  - vulnerability: CVE-2026-74474
+  ### CVE-2026-74475
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74475]
+  - vulnerability: CVE-2026-74475
+  ### CVE-2026-74476
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74476]
+  - vulnerability: CVE-2026-74476
+  ### CVE-2026-74478
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74478]
+  - vulnerability: CVE-2026-74478
+  ### CVE-2026-74480
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74480]
+  - vulnerability: CVE-2026-74480
+  ### CVE-2026-74493
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74493]
+  - vulnerability: CVE-2026-74493
+  ### CVE-2026-74495
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74495]
+  - vulnerability: CVE-2026-74495
+  ### CVE-2026-74521
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74521]
+  - vulnerability: CVE-2026-74521
+  ### CVE-2026-74556
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74556]
+  - vulnerability: CVE-2026-74556
+  ### CVE-2026-74569
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74569]
+  - vulnerability: CVE-2026-74569
+  ### CVE-2026-74581
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74581]
+  - vulnerability: CVE-2026-74581
+  ### CVE-2026-74586
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74586]
+  - vulnerability: CVE-2026-74586
+  ### CVE-2026-74587
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74587]
+  - vulnerability: CVE-2026-74587
+  ### CVE-2026-74588
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74588]
+  - vulnerability: CVE-2026-74588
+  ### CVE-2026-74597
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74597]
+  - vulnerability: CVE-2026-74597
+  ### CVE-2026-74608
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74608]
+  - vulnerability: CVE-2026-74608
+  ### CVE-2026-74611
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-74611]
+  - vulnerability: CVE-2026-74611
+  ### CVE-2026-74612
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74612]
+  - vulnerability: CVE-2026-74612
+  ### CVE-2026-74616
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74616]
+  - vulnerability: CVE-2026-74616
+  ### CVE-2026-74628
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74628]
+  - vulnerability: CVE-2026-74628
+  ### CVE-2026-74662
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74662]
+  - vulnerability: CVE-2026-74662
+  ### CVE-2026-74669
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74669]
+  - vulnerability: CVE-2026-74669
+  ### CVE-2026-74688
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74688]
+  - vulnerability: CVE-2026-74688
+  ### CVE-2026-74705
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74705]
+  - vulnerability: CVE-2026-74705
+  ### CVE-2026-74723
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-74723]
+  - vulnerability: CVE-2026-74723
+  ### CVE-2026-74730
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74730]
+  - vulnerability: CVE-2026-74730
+  ### CVE-2026-74737
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74737]
+  - vulnerability: CVE-2026-74737
+  ### CVE-2026-74743
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74743]
+  - vulnerability: CVE-2026-74743
+  ### CVE-2026-74744
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74744]
+  - vulnerability: CVE-2026-74744
+  ### CVE-2026-74746
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-74746]
+  - vulnerability: CVE-2026-74746
+  ### CVE-2026-74752
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-74752]
+  - vulnerability: CVE-2026-74752
+  ### CVE-2026-80528
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80528]
+  - vulnerability: CVE-2026-80528
+  ### CVE-2026-80551
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80551]
+  - vulnerability: CVE-2026-80551
+  ### CVE-2026-80554
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80554]
+  - vulnerability: CVE-2026-80554
+  ### CVE-2026-80557
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80557]
+  - vulnerability: CVE-2026-80557
+  ### CVE-2026-80558
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80558]
+  - vulnerability: CVE-2026-80558
+  ### CVE-2026-80561
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80561]
+  - vulnerability: CVE-2026-80561
+  ### CVE-2026-80585
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80585]
+  - vulnerability: CVE-2026-80585
+  ### CVE-2026-80586
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80586]
+  - vulnerability: CVE-2026-80586
+  ### CVE-2026-80587
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80587]
+  - vulnerability: CVE-2026-80587
+  ### CVE-2026-80589
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80589]
+  - vulnerability: CVE-2026-80589
+  ### CVE-2026-80600
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-80600]
+  - vulnerability: CVE-2026-80600
+  ### CVE-2026-80603
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-80603]
+  - vulnerability: CVE-2026-80603
+  ### CVE-2026-80634
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-80634]
+  - vulnerability: CVE-2026-80634
+  ### CVE-2026-80670
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-80670]
+  - vulnerability: CVE-2026-80670
+  ### CVE-2026-80671
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80671]
+  - vulnerability: CVE-2026-80671
+  ### CVE-2026-80681
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80681]
+  - vulnerability: CVE-2026-80681
+  ### CVE-2026-80684
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80684]
+  - vulnerability: CVE-2026-80684
+  ### CVE-2026-80693
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-80693]
+  - vulnerability: CVE-2026-80693
+  ### CVE-2026-80694
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80694]
+  - vulnerability: CVE-2026-80694
+  ### CVE-2026-80714
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80714]
+  - vulnerability: CVE-2026-80714
+  ### CVE-2026-80725
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-80725]
+  - vulnerability: CVE-2026-80725
+  ### CVE-2026-80976
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80976]
+  - vulnerability: CVE-2026-80976
+  ### CVE-2026-80980
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-80980]
+  - vulnerability: CVE-2026-80980
+  ### CVE-2026-81002
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-81002]
+  - vulnerability: CVE-2026-81002
+  ### CVE-2026-89448
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89448]
+  - vulnerability: CVE-2026-89448
+  ### CVE-2026-89478
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89478]
+  - vulnerability: CVE-2026-89478
+  ### CVE-2026-89479
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89479]
+  - vulnerability: CVE-2026-89479
+  ### CVE-2026-89482
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89482]
+  - vulnerability: CVE-2026-89482
+  ### CVE-2026-89485
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89485]
+  - vulnerability: CVE-2026-89485
+  ### CVE-2026-89492
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89492]
+  - vulnerability: CVE-2026-89492
+  ### CVE-2026-89494
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89494]
+  - vulnerability: CVE-2026-89494
+  ### CVE-2026-89495
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89495]
+  - vulnerability: CVE-2026-89495
+  ### CVE-2026-89526
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89526]
+  - vulnerability: CVE-2026-89526
+  ### CVE-2026-89530
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89530]
+  - vulnerability: CVE-2026-89530
+  ### CVE-2026-89532
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89532]
+  - vulnerability: CVE-2026-89532
+  ### CVE-2026-89533
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89533]
+  - vulnerability: CVE-2026-89533
+  ### CVE-2026-89536
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89536]
+  - vulnerability: CVE-2026-89536
+  ### CVE-2026-89537
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-89537]
+  - vulnerability: CVE-2026-89537
+  ### CVE-2026-89538
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89538]
+  - vulnerability: CVE-2026-89538
+  ### CVE-2026-89541
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89541]
+  - vulnerability: CVE-2026-89541
+  ### CVE-2026-89542
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89542]
+  - vulnerability: CVE-2026-89542
+  ### CVE-2026-89550
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89550]
+  - vulnerability: CVE-2026-89550
+  ### CVE-2026-89551
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89551]
+  - vulnerability: CVE-2026-89551
+  ### CVE-2026-89555
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89555]
+  - vulnerability: CVE-2026-89555
+  ### CVE-2026-89631
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-89631]
+  - vulnerability: CVE-2026-89631
+  ### CVE-2026-89633
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89633]
+  - vulnerability: CVE-2026-89633
+  ### CVE-2026-89634
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89634]
+  - vulnerability: CVE-2026-89634
+  ### CVE-2026-89636
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89636]
+  - vulnerability: CVE-2026-89636
+  ### CVE-2026-89637
+  # No use of samba in Azimuth
+  - vulnerability: CVE-2026-89637
+  ### CVE-2026-89643
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89643]
+  - vulnerability: CVE-2026-89643
+  ### CVE-2026-89649
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89649]
+  - vulnerability: CVE-2026-89649
+  ### CVE-2026-89650
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89650]
+  - vulnerability: CVE-2026-89650
+  ### CVE-2026-89652
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89652]
+  - vulnerability: CVE-2026-89652
+  ### CVE-2026-89653
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89653]
+  - vulnerability: CVE-2026-89653
+  ### CVE-2026-89654
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-89654]
+  - vulnerability: CVE-2026-89654
+  ### CVE-2026-89655
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89655]
+  - vulnerability: CVE-2026-89655
+  ### CVE-2026-89656
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89656]
+  - vulnerability: CVE-2026-89656
+  ### CVE-2026-89659
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89659]
+  - vulnerability: CVE-2026-89659
+  ### CVE-2026-89662
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89662]
+  - vulnerability: CVE-2026-89662
+  ### CVE-2026-89669
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89669]
+  - vulnerability: CVE-2026-89669
+  ### CVE-2026-89671
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89671]
+  - vulnerability: CVE-2026-89671
+  ### CVE-2026-89672
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89672]
+  - vulnerability: CVE-2026-89672
+  ### CVE-2026-89674
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89674]
+  - vulnerability: CVE-2026-89674
+  ### CVE-2026-89675
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-89675]
+  - vulnerability: CVE-2026-89675
+  ### CVE-2026-89676
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89676]
+  - vulnerability: CVE-2026-89676
+  ### CVE-2026-89686
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89686]
+  - vulnerability: CVE-2026-89686
+  ### CVE-2026-89697
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89697]
+  - vulnerability: CVE-2026-89697
+  ### CVE-2026-89702
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89702]
+  - vulnerability: CVE-2026-89702
+  ### CVE-2026-89708
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89708]
+  - vulnerability: CVE-2026-89708
+  ### CVE-2026-89712
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89712]
+  - vulnerability: CVE-2026-89712
+  ### CVE-2026-89713
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89713]
+  - vulnerability: CVE-2026-89713
+  ### CVE-2026-89778
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89778]
+  - vulnerability: CVE-2026-89778
+  ### CVE-2026-89779
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89779]
+  - vulnerability: CVE-2026-89779
+  ### CVE-2026-89783
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89783]
+  - vulnerability: CVE-2026-89783
+  ### CVE-2026-89786
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89786]
+  - vulnerability: CVE-2026-89786
+  ### CVE-2026-89788
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-89788]
+  - vulnerability: CVE-2026-89788
+  ### CVE-2026-89846
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89846]
+  - vulnerability: CVE-2026-89846
+  ### CVE-2026-89847
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89847]
+  - vulnerability: CVE-2026-89847
+  ### CVE-2026-89857
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89857]
+  - vulnerability: CVE-2026-89857
+  ### CVE-2026-89930
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89930]
+  - vulnerability: CVE-2026-89930
+  ### CVE-2026-89969
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89969]
+  - vulnerability: CVE-2026-89969
+  ### CVE-2026-89970
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89970]
+  - vulnerability: CVE-2026-89970
+  ### CVE-2026-89972
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89972]
+  - vulnerability: CVE-2026-89972
+  ### CVE-2026-90011
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-90011]
+  - vulnerability: CVE-2026-90011
+  ### CVE-2026-90036
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-90036]
+  - vulnerability: CVE-2026-90036
+  ### CVE-2026-90037
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-90037]
+  - vulnerability: CVE-2026-90037
+  ### CVE-2026-90042
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-90042]
+  - vulnerability: CVE-2026-90042
+  ### CVE-2026-90048
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-90048]
+  - vulnerability: CVE-2026-90048
+  ### CVE-2026-90049
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-90049]
+  - vulnerability: CVE-2026-90049
+  ### CVE-2026-90104
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-90104]
+  - vulnerability: CVE-2026-90104
+  ### CVE-2026-90110
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-90110]
+  - vulnerability: CVE-2026-90110
+  ### CVE-2026-90151
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-90151]
+  - vulnerability: CVE-2026-90151
+  ### CVE-2026-90230
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-90230]
+  - vulnerability: CVE-2026-90230
+  ### CVE-2026-90235
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-90235]
+  - vulnerability: CVE-2026-90235
+  ### CVE-2026-90413
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-90413]
+  - vulnerability: CVE-2026-90413
+  ### CVE-2026-90414
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-90414]
+  - vulnerability: CVE-2026-90414
+  ### CVE-2026-93207
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-93207]
+  - vulnerability: CVE-2026-93207
+  ### CVE-2026-93228
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-93228]
+  - vulnerability: CVE-2026-93228
+  ### CVE-2026-97413
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-97413]
+  - vulnerability: CVE-2026-97413
+  ### CVE-2026-98323
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-98323]
+  - vulnerability: CVE-2026-98323
+  ### CVE-2026-98365
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-98365]
+  - vulnerability: CVE-2026-98365
+  ### CVE-2026-98464
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-98464]
+  - vulnerability: CVE-2026-98464
+  ### CVE-2026-98490
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-98490]
+  - vulnerability: CVE-2026-98490
+  ### CVE-2026-98548
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-98548]
+  - vulnerability: CVE-2026-98548
+  ### CVE-2026-98549
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-98549]
+  - vulnerability: CVE-2026-98549
+  ### CVE-2026-98959
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-98959]
+  - vulnerability: CVE-2026-98959
+  ### CVE-2026-99078
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-99078]
+  - vulnerability: CVE-2026-99078
+  ### CVE-2026-99079
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-99079]
+  - vulnerability: CVE-2026-99079
+  ### CVE-2026-99153
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-99153]
+  - vulnerability: CVE-2026-99153
+  ### CVE-2026-99154
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-99154]
+  - vulnerability: CVE-2026-99154
+  ### CVE-2026-99304
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99304]
+  - vulnerability: CVE-2026-99304
+  ### CVE-2026-99306
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99306]
+  - vulnerability: CVE-2026-99306
+  ### CVE-2026-99310
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99310]
+  - vulnerability: CVE-2026-99310
+  ### CVE-2026-99362
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99362]
+  - vulnerability: CVE-2026-99362
+  ### CVE-2026-99366
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99366]
+  - vulnerability: CVE-2026-99366
+  ### CVE-2026-99370
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99370]
+  - vulnerability: CVE-2026-99370
+  ### CVE-2026-99385
+  # No use of samba in Azimuth
+  - vulnerability: CVE-2026-99385
+  ### CVE-2026-99513
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99513]
+  - vulnerability: CVE-2026-99513
+  ### CVE-2026-99544
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99544]
+  - vulnerability: CVE-2026-99544
+  ### CVE-2026-99590
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99590]
+  - vulnerability: CVE-2026-99590
+  ### CVE-2026-99634
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99634]
+  - vulnerability: CVE-2026-99634
+  ### CVE-2026-99676
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99676]
+  - vulnerability: CVE-2026-99676
+  ### CVE-2026-99679
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99679]
+  - vulnerability: CVE-2026-99679
+  ### CVE-2026-99680
+  # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99680]
+  - vulnerability: CVE-2026-99680
+  ### CVE-2026-99858
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-99858]
+  - vulnerability: CVE-2026-99858
+  ### CVE-2026-99891
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-99891]
+  - vulnerability: CVE-2026-99891
+  ### CVE-2026-99894
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-99894]
+  - vulnerability: CVE-2026-99894
+  ### CVE-2026-99895
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-99895]
+  - vulnerability: CVE-2026-99895
+  ### CVE-2026-99999
+  # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-99999]
+  - vulnerability: CVE-2026-99999
+  ### CVE-2026-100051
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-100051]
+  - vulnerability: CVE-2026-100051
+  ### CVE-2026-138816
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-138816]
+  - vulnerability: CVE-2026-138816
+  ### CVE-2026-138871
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-138871]
+  - vulnerability: CVE-2026-138871
+  ### CVE-2026-139112
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-139112]
+  - vulnerability: CVE-2026-139112
+  ### CVE-2026-139113
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-139113]
+  - vulnerability: CVE-2026-139113
+  ### CVE-2026-139115
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-139115]
+  - vulnerability: CVE-2026-139115
+  ### CVE-2026-139120
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-139120]
+  - vulnerability: CVE-2026-139120
+  ### CVE-2026-139121
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-139121]
+  - vulnerability: CVE-2026-139121
+  ### CVE-2026-139281
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-139281]
+  - vulnerability: CVE-2026-139281
+  ### CVE-2026-139768
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-139768]
+  - vulnerability: CVE-2026-139768
