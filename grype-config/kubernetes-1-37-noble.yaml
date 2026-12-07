@@ -1331,6 +1331,48 @@ ignore:
   ### CVE-2026-99680
   # FIXME: Vulnerable, no fix 2026-12-03 [https://ubuntu.com/security/CVE-2026-99680]
   - vulnerability: CVE-2026-99680
+  ### CVE-2026-99858
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-99858]
+  - vulnerability: CVE-2026-99858
+  ### CVE-2026-99891
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-99891]
+  - vulnerability: CVE-2026-99891
+  ### CVE-2026-99894
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-99894]
+  - vulnerability: CVE-2026-99894
+  ### CVE-2026-99895
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-99895]
+  - vulnerability: CVE-2026-99895
   ### CVE-2026-99999
   # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-99999]
   - vulnerability: CVE-2026-99999
+  ### CVE-2026-100051
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-100051]
+  - vulnerability: CVE-2026-100051
+  ### CVE-2026-138816
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-138816]
+  - vulnerability: CVE-2026-138816
+  ### CVE-2026-138871
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-138871]
+  - vulnerability: CVE-2026-138871
+  ### CVE-2026-139112
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-139112]
+  - vulnerability: CVE-2026-139112
+  ### CVE-2026-139113
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-139113]
+  - vulnerability: CVE-2026-139113
+  ### CVE-2026-139115
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-139115]
+  - vulnerability: CVE-2026-139115
+  ### CVE-2026-139120
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-139120]
+  - vulnerability: CVE-2026-139120
+  ### CVE-2026-139121
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-139121]
+  - vulnerability: CVE-2026-139121
+  ### CVE-2026-139281
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-139281]
+  - vulnerability: CVE-2026-139281
+  ### CVE-2026-139768
+  # FIXME: Vulnerable, no fix 2026-12-07 [https://ubuntu.com/security/CVE-2026-139768]
+  - vulnerability: CVE-2026-139768
