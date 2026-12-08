@@ -822,6 +822,9 @@ ignore:
   ### CVE-2026-72200
   # No use of NTFS in azimuth
   - vulnerability: CVE-2026-72200
+  ### CVE-2026-72210
+  # No use of NTFS in Azimuth
+  - vulnerability: CVE-2026-72210
   ### CVE-2026-72217
   # Not vulnerable: fix backported in Ubuntu linux 6.8.0-147.147 [https://ubuntu.com/security/CVE-2026-72217]
   - vulnerability: CVE-2026-72217
@@ -1197,6 +1200,12 @@ ignore:
   ### CVE-2026-89555
   # Not vulnerable: fix backported in Ubuntu linux 6.8.0-149.149 [https://ubuntu.com/security/CVE-2026-89555]
   - vulnerability: CVE-2026-89555
+  ### CVE-2026-89610
+  # No use of NTFS in Azimuth
+  - vulnerability: CVE-2026-89610
+  ### CVE-2026-89611
+  # No use of NTFS in Azimuth
+  - vulnerability: CVE-2026-89611
   ### CVE-2026-89631
   # Not vulnerable: fix backported in Ubuntu linux 6.8.0-151.151 [https://ubuntu.com/security/CVE-2026-89631]
   - vulnerability: CVE-2026-89631
