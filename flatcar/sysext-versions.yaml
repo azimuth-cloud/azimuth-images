@@ -30,38 +30,38 @@ sysexts:
       cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/containerd-2.4.3-arm64.cosign.bundle
   kubernetes:
     v1.35:
-      version: v1.35.11
+      version: v1.35.12
       x86_64:
-        url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.35.11-x86-64.raw
-        checksum_sha512: sha512-2420ff9e17889e8fe7cd866ae4fb66f1ad71689f96c64db01bc71dc13c777c485596211537302904216243ddbc0aebeb4c78455a1412c8f7d3f30758443084e7
-        sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.35.11-x86-64-sbom.json
-        cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.35.11-x86-64.cosign.bundle
+        url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.35.12-x86-64.raw
+        checksum_sha512: sha512-7dab49a59aa9040810b8e8c59ea0eccb7a6515d8cb73cb0c3731679b71ef0a5c3f8552d1b533475f907d090a47f07fbeb8107db09fe745f33a59c7b358993882
+        sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.35.12-x86-64-sbom.json
+        cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.35.12-x86-64.cosign.bundle
       aarch64:
-        url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.35.11-arm64.raw
-        checksum_sha512: sha512-89300fac9bf4f14e14a621a31a4b9218d0e0d2013d612ddfa7aa622648ba4f751072d57e45edbfc7e7cd0c433bdcf236d14ff4ed619e71231fcec931b90605f4
-        sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.35.11-arm64-sbom.json
-        cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.35.11-arm64.cosign.bundle
+        url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.35.12-arm64.raw
+        checksum_sha512: sha512-562adcd32a2625538e0e3cabdb49ce9d58f73054c5a3a1123f6aa184332a2f84e6a5d3b2f8e593068ce7e2ef35b2edddb8ea925e692f88f4198c6b569fcb382b
+        sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.35.12-arm64-sbom.json
+        cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.35.12-arm64.cosign.bundle
     v1.36:
-      version: v1.36.7
+      version: v1.36.8
       x86_64:
-        url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.36.7-x86-64.raw
-        checksum_sha512: sha512-369b5c23f0488dd33c31dfdb87e0ad3717134a4d0015f67768b715d18d931a2fe27bd689ac3d39ac8c1069f2a590b569dd1ceb784d1fc634c88a5e4240fef6ea
-        sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.36.7-x86-64-sbom.json
-        cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.36.7-x86-64.cosign.bundle
+        url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.36.8-x86-64.raw
+        checksum_sha512: sha512-33e2575f33fc32fec326eb691bc538b608abe60bcbe22024eaba300f0e9abb3a27a59d019f428ed58fbd50cb975552b0dfd08107b820446505944be20c8b322c
+        sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.36.8-x86-64-sbom.json
+        cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.36.8-x86-64.cosign.bundle
       aarch64:
-        url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.36.7-arm64.raw
-        checksum_sha512: sha512-401bde406d66dca53842fa15ee46c9abc9c72187f0f458f3fa14ca11e59e441ad5c031d34eba6ca3caa0d4d3b06df95f0fda712bad2732af284fc45a41a02128
-        sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.36.7-arm64-sbom.json
-        cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.36.7-arm64.cosign.bundle
+        url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.36.8-arm64.raw
+        checksum_sha512: sha512-13a12adba8cc8032ba6b62a5842919874709ae9590952abca18177f97f883a628bd3373d688c24944edae7c3b91a623a8921f6af3824be0a4dc11253e545e66c
+        sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.36.8-arm64-sbom.json
+        cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.36.8-arm64.cosign.bundle
     v1.37:
-      version: v1.37.3
+      version: v1.37.4
       x86_64:
-        url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.37.3-x86-64.raw
-        checksum_sha512: sha512-8fb7fc82400223a467537829f1a0df9581e4be63f75b39724f7cc8e92ec573de82066db1652e8e82c4d7b785ee263dda2798f0db503a9b8f4a949e600faf0112
-        sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.37.3-x86-64-sbom.json
-        cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.37.3-x86-64.cosign.bundle
+        url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.37.4-x86-64.raw
+        checksum_sha512: sha512-70bf0825065b968a1a0ee436e2fc094ff7ba9aa734713152b33312d033c34f5dba6e1007db5d6e5e83d99e4b63fe2f495c0df28ca5acb2e3bdbe256076fdd4f3
+        sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.37.4-x86-64-sbom.json
+        cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.37.4-x86-64.cosign.bundle
       aarch64:
-        url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.37.3-arm64.raw
-        checksum_sha512: sha512-a5ff57b56627677400a1578a4487e1da9b484a8324e8571bee30c966be618c76c95e6a6656a1d499e2eba37038b363d992df55af47b1f4df45eba396d453f356
-        sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.37.3-arm64-sbom.json
-        cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.37.3-arm64.cosign.bundle
+        url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.37.4-arm64.raw
+        checksum_sha512: sha512-932ecca5dec1282278e3e9a10b983ccd3c618b6f94f319fc40bf01b3489fa519ff982fa4479a2aa50bb7462f1e0f308fa89550515749a30e7d4c93038f8f4073
+        sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.37.4-arm64-sbom.json
+        cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysexts/kubernetes-v1.37.4-arm64.cosign.bundle
