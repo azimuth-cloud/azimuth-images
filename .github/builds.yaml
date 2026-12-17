@@ -29,3 +29,7 @@
 - name: kubernetes-1-37-noble
   template: kubernetes
   var-files: common,kvm,linux,ubuntu-noble,kubernetes,kubernetes_1_37
+
+- name: kubernetes-1-38-noble
+  template: kubernetes
+  var-files: common,kvm,linux,ubuntu-noble,kubernetes,kubernetes_amdgpu,kubernetes_1_38
