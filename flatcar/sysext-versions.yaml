@@ -1,20 +1,20 @@
 image:
   x86_64:
-    version: 4757.2.4
-    name: flatcar-stable-4757.2.4-x86_64
-    url: https://azimuth-images.stackhpc.cloud/flatcar/sysext-image/flatcar-stable-4757.2.4-x86_64.img
-    checksum: sha256:5e2c6c6c0089a7da9d04b2eca6a6a9501b8a408e1fe523c8f6c90db5eda9dc95
-    checksum_sha512: sha512:b65d62dd087651fa54cb5bddcad0a31bbd2f5722e2a775abdaa9a5a2047729b8a2cc788d865af60abfbe12acfe155bd4ed737307b3fd4c56331d723640c767da
-    cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysext-image/flatcar-stable-4757.2.4-x86_64.cosign.bundle
-    image_sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysext-image/flatcar-stable-4757.2.4-x86_64-sbom.json
+    version: 4757.2.6
+    name: flatcar-stable-4757.2.6-x86_64
+    url: https://azimuth-images.stackhpc.cloud/flatcar/sysext-image/flatcar-stable-4757.2.6-x86_64.img
+    checksum: sha256:7ac21397cb3bcb1b4a01a9dc0df4af01dbda9bac697bef802273ac6dbfe6fe96
+    checksum_sha512: sha512:6042a33e4c03d93713b1dac146c3605af01856a514a14c93c33df298ee5a429eb976548e8bb015a99584b133e546a71efdc8db75cf0b6566937cd39f51535079
+    cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysext-image/flatcar-stable-4757.2.6-x86_64.cosign.bundle
+    image_sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysext-image/flatcar-stable-4757.2.6-x86_64-sbom.json
   aarch64:
-    version: 4757.2.4
-    name: flatcar-stable-4757.2.4-aarch64
-    url: https://azimuth-images.stackhpc.cloud/flatcar/sysext-image/flatcar-stable-4757.2.4-aarch64.img
-    checksum: sha256:1cfa7518e711aefa2fc5b03e89ee9b35b7ace1269775ff1087420dc413267d99
-    checksum_sha512: sha512:48c3c917dd6a1a756bcd85de8087967b10f5e04778873ce90a1b0a105ac05c5f51e55fc992910a983351395225536f5b4f52e179ebe1aa97227e67080a54521a
-    cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysext-image/flatcar-stable-4757.2.4-aarch64.cosign.bundle
-    image_sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysext-image/flatcar-stable-4757.2.4-aarch64-sbom.json
+    version: 4757.2.6
+    name: flatcar-stable-4757.2.6-aarch64
+    url: https://azimuth-images.stackhpc.cloud/flatcar/sysext-image/flatcar-stable-4757.2.6-aarch64.img
+    checksum: sha256:bfc870a57d0564b2477070e3d3ec5f11f1477cda78f1844883d824bc66a008bb
+    checksum_sha512: sha512:d3be62cbb046af9a0b9c8678a28fa39ac9574413866f22a1d49165523fa64eacc23c44ee46dfbab5431dd5bc8807562e5a055b2c0d19acfcf5e302de01c03b1c
+    cosign_bundle_url: https://azimuth-images.stackhpc.cloud/flatcar/sysext-image/flatcar-stable-4757.2.6-aarch64.cosign.bundle
+    image_sbom_url: https://azimuth-images.stackhpc.cloud/flatcar/sysext-image/flatcar-stable-4757.2.6-aarch64-sbom.json
 sysexts:
   containerd:
     version: 2.4.3
