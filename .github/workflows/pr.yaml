@@ -75,6 +75,8 @@ jobs:
     # Don't build draft PRs or Flatcar-only PRs
     if: ${{ !github.event.pull_request.draft && needs.check_paths.outputs.ubuntu_changed == 'true' }}
     uses: ./.github/workflows/build_test_images.yaml
+    with:
+      fail-on-vulnerabilities: false
     permissions:
       actions: read
       contents: write

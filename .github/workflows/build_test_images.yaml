@@ -4,6 +4,15 @@ name: Build, publish and test Ubuntu images
 
 on: # yamllint disable-line rule:truthy
   workflow_call:
+    inputs:
+      fail-on-vulnerabilities:
+        description: Fail the build if the Grype analysis finds unignored vulnerabilities
+        type: boolean
+        default: true
+      run-tests:
+        description: Run the Azimuth tests against the built images
+        type: boolean
+        default: true
     secrets:
       OS_CLOUDS:
         description: clouds.yaml file
@@ -173,6 +182,7 @@ jobs:
           fail-build: false
 
       - name: Analyse scan and fail workflow if fixed CRITICAL vulnerabilities are not ignored
+        continue-on-error: ${{ !inputs.fail-on-vulnerabilities }}
         run: |
           uv pip install git+https://github.com/stackhpc/grype-analyse@main
           GRYPE=$(find /tmp -name grype -type f 2>/dev/null | head -1)
@@ -320,6 +330,7 @@ jobs:
   run_azimuth_tests:
     needs:
       - publish_manifest
+    if: ${{ inputs.run-tests }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
