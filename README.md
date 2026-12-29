@@ -68,6 +68,8 @@ ENV_VAR_FILES=common,kvm,linux,ubuntu-noble \
 
 The workstation build downloads the image, removes the build copy from OpenStack and leaves a `.qcow2` file in the current directory.
 
+To build a Kubernetes image with an LVM disk layout, see [LVM images](./docs/lvm-images.md).
+
 ## Developing locally
 
 To run the GitHub Actions linters locally, use:
